@@ -74,6 +74,9 @@
     "@npmcli/config": {
       "glob": "^14.0.2",
       "minimatch": "^11.0.1"
+    },
+    "flat-cache": {
+      "rimraf": "^6.1.5"
     }
   }
 }
