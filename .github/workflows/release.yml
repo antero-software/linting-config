@@ -9,38 +9,44 @@ on:
         required: true
         type: string
       prerelease:
-        description: 'Mark the GitHub Release as a prerelease?'
+        description:
+          'Prerelease? Publishes as "next" instead of "latest". Implied by a
+          version such as 2.0.0-rc.1'
         required: false
         default: 'false'
         type: choice
         options: ['false', 'true']
 
-permissions:
-  contents: write
+# Each job asks for what it needs
+permissions: {}
 
 jobs:
-  tag_and_release:
+  # Runs the dependencies' code, so it only gets read access
+  test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           ref: main
           fetch-depth: 0
+          persist-credentials: false
 
-      - name: Ensure latest main
-        run: |
-          git fetch origin main --prune --tags
-          git checkout main
-          git reset --hard origin/main
+      - name: Record the commit to release
+        id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Sanity checks
         shell: bash
+        env:
+          VERSION: ${{ inputs.version }}
         run: |
-          VERSION="${{ inputs.version }}"
           # Tag must not exist
-          git fetch --tags --force
-          if git rev-parse "v$VERSION" >/dev/null 2>&1; then
+          if git rev-parse "refs/tags/v$VERSION" >/dev/null 2>&1; then
             echo "::error ::Tag v$VERSION already exists"; exit 1
           fi
           # package.json must exist and match the input version
@@ -50,6 +56,51 @@ jobs:
             echo "::error ::package.json version ($PKG_VERSION) != input ($VERSION)"; exit 1
           fi
 
+      - name: Install Node
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: npm test
+
+  tag_and_release:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # push the tag, create the GitHub Release
+      packages: write # publish to GitHub Packages
+    env:
+      VERSION: ${{ inputs.version }}
+    steps:
+      - name: Checkout the tested commit
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ needs.test.outputs.sha }}
+          fetch-depth: 0
+
+      - name: Install Node
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@antero-software'
+
+      - name: Choose the dist-tag
+        shell: bash
+        env:
+          PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          # Build metadata (after a +) may contain a hyphen of its own
+          if [ "$PRERELEASE" = "true" ] || [[ "${VERSION%%+*}" == *-* ]]; then
+            echo "DIST_TAG=next" >> "$GITHUB_ENV"
+          else
+            echo "DIST_TAG=latest" >> "$GITHUB_ENV"
+          fi
+
       - name: Configure git identity as triggering actor (for tagger)
         run: |
           git config user.name "${{ github.actor }}"
@@ -57,17 +108,27 @@ jobs:
 
       - name: Create and push tag
         shell: bash
-        env:
-          VERSION: ${{ inputs.version }}
         run: |
+          # Already there when this job is run again after a failed publish
+          if [ "$(git rev-parse -q --verify "refs/tags/v$VERSION^{commit}")" = "$(git rev-parse HEAD)" ]; then
+            echo "Tag v$VERSION already points at this commit"
+            exit 0
+          fi
           git tag -a "v$VERSION" -m "Release v$VERSION"
           git push origin "v$VERSION"
 
+      - name: Publish to GitHub Packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm publish --ignore-scripts --tag "$DIST_TAG"
+
       - name: Create GitHub Release (auto notes)
+        shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET: ${{ needs.test.outputs.sha }}
         run: |
-          gh release create "v${{ inputs.version }}" \
-            --target main \
+          gh release create "v$VERSION" \
+            --target "$TARGET" \
             --generate-notes \
-            $([ "${{ inputs.prerelease }}" = "true" ] && echo --prerelease || true)
+            $([ "$DIST_TAG" = "next" ] && echo --prerelease || true)

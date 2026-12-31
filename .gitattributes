@@ -1,0 +1,2 @@
+# Tests how problems are located in a file with Windows line endings
+test/fixtures/crlf.js -text

@@ -1,0 +1,5 @@
+{
+  "name": "fixture",
+  "list": [1, 2, 3],
+  "a-b": { "nested": true }
+}
