@@ -1,3 +1,9 @@
-module.exports = {
-  overrides: [{ files: '*.json', parser: 'jsonc-eslint-parser', rules: {} }],
-};
+const jsoncParser = require('jsonc-eslint-parser');
+
+module.exports = [
+  {
+    name: 'antero/json',
+    files: ['**/*.json'],
+    languageOptions: { parser: jsoncParser },
+  },
+];

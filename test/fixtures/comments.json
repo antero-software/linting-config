@@ -1,0 +1,6 @@
+{
+  // A comment
+  "number": -1.5e3,
+  'single': 0x1f,
+  unquoted: [null, true, "\u0041",],
+}

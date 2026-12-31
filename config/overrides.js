@@ -1,11 +1,14 @@
-module.exports = {
-  rules: {
-    '@eslint-community/eslint-comments/no-unused-disable': 'error',
+module.exports = [
+  {
+    name: 'antero/overrides',
+    rules: {
+      '@eslint-community/eslint-comments/no-unused-disable': 'error',
 
-    // Anoying rules that slow dev
-    'no-unused-vars': 'off',
+      // Anoying rules that slow dev
+      'no-unused-vars': 'off',
 
-    // index.js ~ export { default } from './Module';
-    'no-restricted-exports': 'off',
+      // index.js ~ export { default } from './Module';
+      'no-restricted-exports': 'off',
+    },
   },
-};
+];

@@ -1,0 +1,6758 @@
+{
+  "version": "1.0.8",
+  "packages": {
+    "@eslint-community/eslint-plugin-eslint-comments": "4.5.0",
+    "@typescript-eslint/eslint-plugin": "8.73.0",
+    "@typescript-eslint/parser": "8.73.0",
+    "eslint": "8.57.1",
+    "eslint-config-airbnb": "19.0.4",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-cypress": "3.6.0",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-jest": "29.17.1",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-mdx": "3.10.3",
+    "eslint-plugin-prettier": "5.5.4",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "4.6.2",
+    "eslint-plugin-simple-import-sort": "12.1.1",
+    "eslint-plugin-storybook": "10.6.7",
+    "jsonc-eslint-parser": "2.4.1"
+  },
+  "linted": [
+    "ambient.d.ts",
+    "browser.js",
+    "calls.test.ts",
+    "comments.json",
+    "component.stories.tsx",
+    "component.story.tsx",
+    "component.tsx",
+    "config.mts",
+    "crlf.js",
+    "data.json",
+    "directives.ts",
+    "document.mdx",
+    "factory.stories.tsx",
+    "flow.cy.js",
+    "flow.cy.ts",
+    "helper.ts",
+    "interactions.stories.tsx",
+    "module.ts",
+    "sameSource.ts",
+    "script.js",
+    "typed.stories.tsx",
+    "typescriptAware.ts",
+    "unit.spec.tsx",
+    "unit.test.jsx",
+    "unit.test.ts",
+    "view.tsx",
+    "waiting.cy.js"
+  ],
+  "common": {
+    "globals": {
+      "AbortController": false,
+      "AbortSignal": false,
+      "AggregateError": false,
+      "AnalyserNode": false,
+      "Animation": false,
+      "AnimationEffectReadOnly": false,
+      "AnimationEffectTiming": false,
+      "AnimationEffectTimingReadOnly": false,
+      "AnimationEvent": false,
+      "AnimationPlaybackEvent": false,
+      "AnimationTimeline": false,
+      "ApplicationCache": false,
+      "ApplicationCacheErrorEvent": false,
+      "Array": false,
+      "ArrayBuffer": false,
+      "Atomics": false,
+      "Attr": false,
+      "Audio": false,
+      "AudioBuffer": false,
+      "AudioBufferSourceNode": false,
+      "AudioContext": false,
+      "AudioDestinationNode": false,
+      "AudioListener": false,
+      "AudioNode": false,
+      "AudioParam": false,
+      "AudioProcessingEvent": false,
+      "AudioScheduledSourceNode": false,
+      "AudioWorkletGlobalScope": false,
+      "AudioWorkletNode": false,
+      "AudioWorkletProcessor": false,
+      "BarProp": false,
+      "BaseAudioContext": false,
+      "BatteryManager": false,
+      "BeforeUnloadEvent": false,
+      "BigInt": false,
+      "BigInt64Array": false,
+      "BigUint64Array": false,
+      "BiquadFilterNode": false,
+      "Blob": false,
+      "BlobEvent": false,
+      "Boolean": false,
+      "BroadcastChannel": false,
+      "BudgetService": false,
+      "Buffer": false,
+      "ByteLengthQueuingStrategy": false,
+      "CSS": false,
+      "CSSConditionRule": false,
+      "CSSFontFaceRule": false,
+      "CSSGroupingRule": false,
+      "CSSImportRule": false,
+      "CSSKeyframeRule": false,
+      "CSSKeyframesRule": false,
+      "CSSMatrixComponent": false,
+      "CSSMediaRule": false,
+      "CSSNamespaceRule": false,
+      "CSSPageRule": false,
+      "CSSPerspective": false,
+      "CSSRotate": false,
+      "CSSRule": false,
+      "CSSRuleList": false,
+      "CSSScale": false,
+      "CSSSkew": false,
+      "CSSSkewX": false,
+      "CSSSkewY": false,
+      "CSSStyleDeclaration": false,
+      "CSSStyleRule": false,
+      "CSSStyleSheet": false,
+      "CSSSupportsRule": false,
+      "CSSTransformValue": false,
+      "CSSTranslate": false,
+      "Cache": false,
+      "CacheStorage": false,
+      "CanvasCaptureMediaStreamTrack": false,
+      "CanvasGradient": false,
+      "CanvasPattern": false,
+      "CanvasRenderingContext2D": false,
+      "ChannelMergerNode": false,
+      "ChannelSplitterNode": false,
+      "CharacterData": false,
+      "ClipboardEvent": false,
+      "ClipboardItem": false,
+      "CloseEvent": false,
+      "Comment": false,
+      "CompositionEvent": false,
+      "CompressionStream": false,
+      "ConstantSourceNode": false,
+      "ConvolverNode": false,
+      "CountQueuingStrategy": false,
+      "Credential": false,
+      "CredentialsContainer": false,
+      "Crypto": false,
+      "CryptoKey": false,
+      "CustomElementRegistry": false,
+      "CustomEvent": false,
+      "DOMError": false,
+      "DOMException": false,
+      "DOMImplementation": false,
+      "DOMMatrix": false,
+      "DOMMatrixReadOnly": false,
+      "DOMParser": false,
+      "DOMPoint": false,
+      "DOMPointReadOnly": false,
+      "DOMQuad": false,
+      "DOMRect": false,
+      "DOMRectList": false,
+      "DOMRectReadOnly": false,
+      "DOMStringList": false,
+      "DOMStringMap": false,
+      "DOMTokenList": false,
+      "DataTransfer": false,
+      "DataTransferItem": false,
+      "DataTransferItemList": false,
+      "DataView": false,
+      "Date": false,
+      "DecompressionStream": false,
+      "DelayNode": false,
+      "DeviceMotionEvent": false,
+      "DeviceOrientationEvent": false,
+      "Document": false,
+      "DocumentFragment": false,
+      "DocumentType": false,
+      "DragEvent": false,
+      "DynamicsCompressorNode": false,
+      "Element": false,
+      "Error": false,
+      "ErrorEvent": false,
+      "EvalError": false,
+      "Event": false,
+      "EventSource": false,
+      "EventTarget": false,
+      "File": false,
+      "FileList": false,
+      "FileReader": false,
+      "FinalizationRegistry": false,
+      "Float32Array": false,
+      "Float64Array": false,
+      "FocusEvent": false,
+      "FontFace": false,
+      "FontFaceSetLoadEvent": false,
+      "FormData": false,
+      "FormDataEvent": false,
+      "Function": false,
+      "GainNode": false,
+      "Gamepad": false,
+      "GamepadButton": false,
+      "GamepadEvent": false,
+      "HTMLAllCollection": false,
+      "HTMLAnchorElement": false,
+      "HTMLAreaElement": false,
+      "HTMLAudioElement": false,
+      "HTMLBRElement": false,
+      "HTMLBaseElement": false,
+      "HTMLBodyElement": false,
+      "HTMLButtonElement": false,
+      "HTMLCanvasElement": false,
+      "HTMLCollection": false,
+      "HTMLContentElement": false,
+      "HTMLDListElement": false,
+      "HTMLDataElement": false,
+      "HTMLDataListElement": false,
+      "HTMLDetailsElement": false,
+      "HTMLDialogElement": false,
+      "HTMLDirectoryElement": false,
+      "HTMLDivElement": false,
+      "HTMLDocument": false,
+      "HTMLElement": false,
+      "HTMLEmbedElement": false,
+      "HTMLFieldSetElement": false,
+      "HTMLFontElement": false,
+      "HTMLFormControlsCollection": false,
+      "HTMLFormElement": false,
+      "HTMLFrameElement": false,
+      "HTMLFrameSetElement": false,
+      "HTMLHRElement": false,
+      "HTMLHeadElement": false,
+      "HTMLHeadingElement": false,
+      "HTMLHtmlElement": false,
+      "HTMLIFrameElement": false,
+      "HTMLImageElement": false,
+      "HTMLInputElement": false,
+      "HTMLLIElement": false,
+      "HTMLLabelElement": false,
+      "HTMLLegendElement": false,
+      "HTMLLinkElement": false,
+      "HTMLMapElement": false,
+      "HTMLMarqueeElement": false,
+      "HTMLMediaElement": false,
+      "HTMLMenuElement": false,
+      "HTMLMetaElement": false,
+      "HTMLMeterElement": false,
+      "HTMLModElement": false,
+      "HTMLOListElement": false,
+      "HTMLObjectElement": false,
+      "HTMLOptGroupElement": false,
+      "HTMLOptionElement": false,
+      "HTMLOptionsCollection": false,
+      "HTMLOutputElement": false,
+      "HTMLParagraphElement": false,
+      "HTMLParamElement": false,
+      "HTMLPictureElement": false,
+      "HTMLPreElement": false,
+      "HTMLProgressElement": false,
+      "HTMLQuoteElement": false,
+      "HTMLScriptElement": false,
+      "HTMLSelectElement": false,
+      "HTMLShadowElement": false,
+      "HTMLSlotElement": false,
+      "HTMLSourceElement": false,
+      "HTMLSpanElement": false,
+      "HTMLStyleElement": false,
+      "HTMLTableCaptionElement": false,
+      "HTMLTableCellElement": false,
+      "HTMLTableColElement": false,
+      "HTMLTableElement": false,
+      "HTMLTableRowElement": false,
+      "HTMLTableSectionElement": false,
+      "HTMLTemplateElement": false,
+      "HTMLTextAreaElement": false,
+      "HTMLTimeElement": false,
+      "HTMLTitleElement": false,
+      "HTMLTrackElement": false,
+      "HTMLUListElement": false,
+      "HTMLUnknownElement": false,
+      "HTMLVideoElement": false,
+      "HashChangeEvent": false,
+      "Headers": false,
+      "History": false,
+      "IDBCursor": false,
+      "IDBCursorWithValue": false,
+      "IDBDatabase": false,
+      "IDBFactory": false,
+      "IDBIndex": false,
+      "IDBKeyRange": false,
+      "IDBObjectStore": false,
+      "IDBOpenDBRequest": false,
+      "IDBRequest": false,
+      "IDBTransaction": false,
+      "IDBVersionChangeEvent": false,
+      "IIRFilterNode": false,
+      "IdleDeadline": false,
+      "Image": false,
+      "ImageBitmap": false,
+      "ImageBitmapRenderingContext": false,
+      "ImageCapture": false,
+      "ImageData": false,
+      "Infinity": false,
+      "InputEvent": false,
+      "Int16Array": false,
+      "Int32Array": false,
+      "Int8Array": false,
+      "IntersectionObserver": false,
+      "IntersectionObserverEntry": false,
+      "Intl": false,
+      "JSON": false,
+      "KeyboardEvent": false,
+      "KeyframeEffect": false,
+      "KeyframeEffectReadOnly": false,
+      "Location": false,
+      "MIDIAccess": false,
+      "MIDIConnectionEvent": false,
+      "MIDIInput": false,
+      "MIDIInputMap": false,
+      "MIDIMessageEvent": false,
+      "MIDIOutput": false,
+      "MIDIOutputMap": false,
+      "MIDIPort": false,
+      "Map": false,
+      "Math": false,
+      "MediaDeviceInfo": false,
+      "MediaDevices": false,
+      "MediaElementAudioSourceNode": false,
+      "MediaEncryptedEvent": false,
+      "MediaError": false,
+      "MediaKeyMessageEvent": false,
+      "MediaKeySession": false,
+      "MediaKeyStatusMap": false,
+      "MediaKeySystemAccess": false,
+      "MediaList": false,
+      "MediaMetadata": false,
+      "MediaQueryList": false,
+      "MediaQueryListEvent": false,
+      "MediaRecorder": false,
+      "MediaSettingsRange": false,
+      "MediaSource": false,
+      "MediaStream": false,
+      "MediaStreamAudioDestinationNode": false,
+      "MediaStreamAudioSourceNode": false,
+      "MediaStreamConstraints": false,
+      "MediaStreamEvent": false,
+      "MediaStreamTrack": false,
+      "MediaStreamTrackEvent": false,
+      "MessageChannel": false,
+      "MessageEvent": false,
+      "MessagePort": false,
+      "MimeType": false,
+      "MimeTypeArray": false,
+      "MouseEvent": false,
+      "MutationEvent": false,
+      "MutationObserver": false,
+      "MutationRecord": false,
+      "NaN": false,
+      "NamedNodeMap": false,
+      "NavigationPreloadManager": false,
+      "Navigator": false,
+      "NavigatorUAData": false,
+      "NetworkInformation": false,
+      "Node": false,
+      "NodeFilter": false,
+      "NodeIterator": false,
+      "NodeList": false,
+      "Notification": false,
+      "Number": false,
+      "Object": false,
+      "OfflineAudioCompletionEvent": false,
+      "OfflineAudioContext": false,
+      "OffscreenCanvas": true,
+      "OffscreenCanvasRenderingContext2D": false,
+      "Option": false,
+      "OscillatorNode": false,
+      "OverconstrainedError": false,
+      "PageTransitionEvent": false,
+      "PannerNode": false,
+      "Path2D": false,
+      "PaymentAddress": false,
+      "PaymentRequest": false,
+      "PaymentRequestUpdateEvent": false,
+      "PaymentResponse": false,
+      "Performance": false,
+      "PerformanceEntry": false,
+      "PerformanceLongTaskTiming": false,
+      "PerformanceMark": false,
+      "PerformanceMeasure": false,
+      "PerformanceNavigation": false,
+      "PerformanceNavigationTiming": false,
+      "PerformanceObserver": false,
+      "PerformanceObserverEntryList": false,
+      "PerformancePaintTiming": false,
+      "PerformanceResourceTiming": false,
+      "PerformanceTiming": false,
+      "PeriodicWave": false,
+      "PermissionStatus": false,
+      "Permissions": false,
+      "PhotoCapabilities": false,
+      "Plugin": false,
+      "PluginArray": false,
+      "PointerEvent": false,
+      "PopStateEvent": false,
+      "Presentation": false,
+      "PresentationAvailability": false,
+      "PresentationConnection": false,
+      "PresentationConnectionAvailableEvent": false,
+      "PresentationConnectionCloseEvent": false,
+      "PresentationConnectionList": false,
+      "PresentationReceiver": false,
+      "PresentationRequest": false,
+      "ProcessingInstruction": false,
+      "ProgressEvent": false,
+      "Promise": false,
+      "PromiseRejectionEvent": false,
+      "Proxy": false,
+      "PushManager": false,
+      "PushSubscription": false,
+      "PushSubscriptionOptions": false,
+      "RTCCertificate": false,
+      "RTCDataChannel": false,
+      "RTCDataChannelEvent": false,
+      "RTCDtlsTransport": false,
+      "RTCIceCandidate": false,
+      "RTCIceGatherer": false,
+      "RTCIceTransport": false,
+      "RTCPeerConnection": false,
+      "RTCPeerConnectionIceEvent": false,
+      "RTCRtpContributingSource": false,
+      "RTCRtpReceiver": false,
+      "RTCRtpSender": false,
+      "RTCSctpTransport": false,
+      "RTCSessionDescription": false,
+      "RTCStatsReport": false,
+      "RTCTrackEvent": false,
+      "RadioNodeList": false,
+      "Range": false,
+      "RangeError": false,
+      "ReadableByteStreamController": false,
+      "ReadableStream": false,
+      "ReadableStreamBYOBReader": false,
+      "ReadableStreamBYOBRequest": false,
+      "ReadableStreamDefaultController": false,
+      "ReadableStreamDefaultReader": false,
+      "ReferenceError": false,
+      "Reflect": false,
+      "RegExp": false,
+      "RemotePlayback": false,
+      "Request": false,
+      "ResizeObserver": false,
+      "ResizeObserverEntry": false,
+      "Response": false,
+      "SVGAElement": false,
+      "SVGAngle": false,
+      "SVGAnimateElement": false,
+      "SVGAnimateMotionElement": false,
+      "SVGAnimateTransformElement": false,
+      "SVGAnimatedAngle": false,
+      "SVGAnimatedBoolean": false,
+      "SVGAnimatedEnumeration": false,
+      "SVGAnimatedInteger": false,
+      "SVGAnimatedLength": false,
+      "SVGAnimatedLengthList": false,
+      "SVGAnimatedNumber": false,
+      "SVGAnimatedNumberList": false,
+      "SVGAnimatedPreserveAspectRatio": false,
+      "SVGAnimatedRect": false,
+      "SVGAnimatedString": false,
+      "SVGAnimatedTransformList": false,
+      "SVGAnimationElement": false,
+      "SVGCircleElement": false,
+      "SVGClipPathElement": false,
+      "SVGComponentTransferFunctionElement": false,
+      "SVGDefsElement": false,
+      "SVGDescElement": false,
+      "SVGDiscardElement": false,
+      "SVGElement": false,
+      "SVGEllipseElement": false,
+      "SVGFEBlendElement": false,
+      "SVGFEColorMatrixElement": false,
+      "SVGFEComponentTransferElement": false,
+      "SVGFECompositeElement": false,
+      "SVGFEConvolveMatrixElement": false,
+      "SVGFEDiffuseLightingElement": false,
+      "SVGFEDisplacementMapElement": false,
+      "SVGFEDistantLightElement": false,
+      "SVGFEDropShadowElement": false,
+      "SVGFEFloodElement": false,
+      "SVGFEFuncAElement": false,
+      "SVGFEFuncBElement": false,
+      "SVGFEFuncGElement": false,
+      "SVGFEFuncRElement": false,
+      "SVGFEGaussianBlurElement": false,
+      "SVGFEImageElement": false,
+      "SVGFEMergeElement": false,
+      "SVGFEMergeNodeElement": false,
+      "SVGFEMorphologyElement": false,
+      "SVGFEOffsetElement": false,
+      "SVGFEPointLightElement": false,
+      "SVGFESpecularLightingElement": false,
+      "SVGFESpotLightElement": false,
+      "SVGFETileElement": false,
+      "SVGFETurbulenceElement": false,
+      "SVGFilterElement": false,
+      "SVGForeignObjectElement": false,
+      "SVGGElement": false,
+      "SVGGeometryElement": false,
+      "SVGGradientElement": false,
+      "SVGGraphicsElement": false,
+      "SVGImageElement": false,
+      "SVGLength": false,
+      "SVGLengthList": false,
+      "SVGLineElement": false,
+      "SVGLinearGradientElement": false,
+      "SVGMPathElement": false,
+      "SVGMarkerElement": false,
+      "SVGMaskElement": false,
+      "SVGMatrix": false,
+      "SVGMetadataElement": false,
+      "SVGNumber": false,
+      "SVGNumberList": false,
+      "SVGPathElement": false,
+      "SVGPatternElement": false,
+      "SVGPoint": false,
+      "SVGPointList": false,
+      "SVGPolygonElement": false,
+      "SVGPolylineElement": false,
+      "SVGPreserveAspectRatio": false,
+      "SVGRadialGradientElement": false,
+      "SVGRect": false,
+      "SVGRectElement": false,
+      "SVGSVGElement": false,
+      "SVGScriptElement": false,
+      "SVGSetElement": false,
+      "SVGStopElement": false,
+      "SVGStringList": false,
+      "SVGStyleElement": false,
+      "SVGSwitchElement": false,
+      "SVGSymbolElement": false,
+      "SVGTSpanElement": false,
+      "SVGTextContentElement": false,
+      "SVGTextElement": false,
+      "SVGTextPathElement": false,
+      "SVGTextPositioningElement": false,
+      "SVGTitleElement": false,
+      "SVGTransform": false,
+      "SVGTransformList": false,
+      "SVGUnitTypes": false,
+      "SVGUseElement": false,
+      "SVGViewElement": false,
+      "Screen": false,
+      "ScreenOrientation": false,
+      "ScriptProcessorNode": false,
+      "SecurityPolicyViolationEvent": false,
+      "Selection": false,
+      "ServiceWorker": false,
+      "ServiceWorkerContainer": false,
+      "ServiceWorkerRegistration": false,
+      "Set": false,
+      "ShadowRoot": false,
+      "SharedArrayBuffer": false,
+      "SharedWorker": false,
+      "SourceBuffer": false,
+      "SourceBufferList": false,
+      "SpeechSynthesisEvent": false,
+      "SpeechSynthesisUtterance": false,
+      "StaticRange": false,
+      "StereoPannerNode": false,
+      "Storage": false,
+      "StorageEvent": false,
+      "StorageManager": false,
+      "String": false,
+      "StyleSheet": false,
+      "StyleSheetList": false,
+      "SubmitEvent": false,
+      "SubtleCrypto": false,
+      "Symbol": false,
+      "SyntaxError": false,
+      "TaskAttributionTiming": false,
+      "Text": false,
+      "TextDecoder": false,
+      "TextDecoderStream": false,
+      "TextEncoder": false,
+      "TextEncoderStream": false,
+      "TextEvent": false,
+      "TextMetrics": false,
+      "TextTrack": false,
+      "TextTrackCue": false,
+      "TextTrackCueList": false,
+      "TextTrackList": false,
+      "TimeRanges": false,
+      "ToggleEvent": false,
+      "Touch": false,
+      "TouchEvent": false,
+      "TouchList": false,
+      "TrackEvent": false,
+      "TransformStream": false,
+      "TransformStreamDefaultController": false,
+      "TransitionEvent": false,
+      "TreeWalker": false,
+      "TypeError": false,
+      "UIEvent": false,
+      "URIError": false,
+      "URL": false,
+      "URLSearchParams": false,
+      "Uint16Array": false,
+      "Uint32Array": false,
+      "Uint8Array": false,
+      "Uint8ClampedArray": false,
+      "VTTCue": false,
+      "ValidityState": false,
+      "VisualViewport": false,
+      "WaveShaperNode": false,
+      "WeakMap": false,
+      "WeakRef": false,
+      "WeakSet": false,
+      "WebAssembly": false,
+      "WebGL2RenderingContext": false,
+      "WebGLActiveInfo": false,
+      "WebGLBuffer": false,
+      "WebGLContextEvent": false,
+      "WebGLFramebuffer": false,
+      "WebGLProgram": false,
+      "WebGLQuery": false,
+      "WebGLRenderbuffer": false,
+      "WebGLRenderingContext": false,
+      "WebGLSampler": false,
+      "WebGLShader": false,
+      "WebGLShaderPrecisionFormat": false,
+      "WebGLSync": false,
+      "WebGLTexture": false,
+      "WebGLTransformFeedback": false,
+      "WebGLUniformLocation": false,
+      "WebGLVertexArrayObject": false,
+      "WebSocket": false,
+      "WheelEvent": false,
+      "Window": false,
+      "Worker": false,
+      "WritableStream": false,
+      "WritableStreamDefaultController": false,
+      "WritableStreamDefaultWriter": false,
+      "XMLDocument": false,
+      "XMLHttpRequest": false,
+      "XMLHttpRequestEventTarget": false,
+      "XMLHttpRequestUpload": false,
+      "XMLSerializer": false,
+      "XPathEvaluator": false,
+      "XPathExpression": false,
+      "XPathResult": false,
+      "XRAnchor": false,
+      "XRBoundedReferenceSpace": false,
+      "XRCPUDepthInformation": false,
+      "XRDepthInformation": false,
+      "XRFrame": false,
+      "XRInputSource": false,
+      "XRInputSourceArray": false,
+      "XRInputSourceEvent": false,
+      "XRInputSourcesChangeEvent": false,
+      "XRPose": false,
+      "XRReferenceSpace": false,
+      "XRReferenceSpaceEvent": false,
+      "XRRenderState": false,
+      "XRRigidTransform": false,
+      "XRSession": false,
+      "XRSessionEvent": false,
+      "XRSpace": false,
+      "XRSystem": false,
+      "XRView": false,
+      "XRViewerPose": false,
+      "XRViewport": false,
+      "XRWebGLBinding": false,
+      "XRWebGLDepthInformation": false,
+      "XRWebGLLayer": false,
+      "XSLTProcessor": false,
+      "__dirname": false,
+      "__filename": false,
+      "addEventListener": false,
+      "alert": false,
+      "applicationCache": false,
+      "atob": false,
+      "blur": false,
+      "btoa": false,
+      "caches": false,
+      "cancelAnimationFrame": false,
+      "cancelIdleCallback": false,
+      "clearImmediate": false,
+      "clearInterval": false,
+      "clearTimeout": false,
+      "clientInformation": false,
+      "close": false,
+      "closed": false,
+      "confirm": false,
+      "console": false,
+      "constructor": false,
+      "createImageBitmap": false,
+      "crypto": false,
+      "customElements": false,
+      "decodeURI": false,
+      "decodeURIComponent": false,
+      "defaultStatus": false,
+      "defaultstatus": false,
+      "devicePixelRatio": false,
+      "dispatchEvent": false,
+      "document": false,
+      "encodeURI": false,
+      "encodeURIComponent": false,
+      "escape": false,
+      "eval": false,
+      "event": false,
+      "exports": true,
+      "external": false,
+      "fetch": false,
+      "find": false,
+      "focus": false,
+      "frameElement": false,
+      "frames": false,
+      "getComputedStyle": false,
+      "getSelection": false,
+      "global": false,
+      "globalThis": false,
+      "hasOwnProperty": false,
+      "history": false,
+      "indexedDB": false,
+      "innerHeight": false,
+      "innerWidth": false,
+      "isFinite": false,
+      "isNaN": false,
+      "isPrototypeOf": false,
+      "isSecureContext": false,
+      "length": false,
+      "localStorage": false,
+      "location": true,
+      "locationbar": false,
+      "matchMedia": false,
+      "menubar": false,
+      "module": false,
+      "moveBy": false,
+      "moveTo": false,
+      "name": false,
+      "navigator": false,
+      "offscreenBuffering": false,
+      "onabort": true,
+      "onafterprint": true,
+      "onanimationend": true,
+      "onanimationiteration": true,
+      "onanimationstart": true,
+      "onappinstalled": true,
+      "onauxclick": true,
+      "onbeforeinstallprompt": true,
+      "onbeforeprint": true,
+      "onbeforeunload": true,
+      "onblur": true,
+      "oncancel": true,
+      "oncanplay": true,
+      "oncanplaythrough": true,
+      "onchange": true,
+      "onclick": true,
+      "onclose": true,
+      "oncontextmenu": true,
+      "oncuechange": true,
+      "ondblclick": true,
+      "ondevicemotion": true,
+      "ondeviceorientation": true,
+      "ondeviceorientationabsolute": true,
+      "ondrag": true,
+      "ondragend": true,
+      "ondragenter": true,
+      "ondragleave": true,
+      "ondragover": true,
+      "ondragstart": true,
+      "ondrop": true,
+      "ondurationchange": true,
+      "onemptied": true,
+      "onended": true,
+      "onerror": true,
+      "onfocus": true,
+      "ongotpointercapture": true,
+      "onhashchange": true,
+      "oninput": true,
+      "oninvalid": true,
+      "onkeydown": true,
+      "onkeypress": true,
+      "onkeyup": true,
+      "onlanguagechange": true,
+      "onload": true,
+      "onloadeddata": true,
+      "onloadedmetadata": true,
+      "onloadstart": true,
+      "onlostpointercapture": true,
+      "onmessage": true,
+      "onmessageerror": true,
+      "onmousedown": true,
+      "onmouseenter": true,
+      "onmouseleave": true,
+      "onmousemove": true,
+      "onmouseout": true,
+      "onmouseover": true,
+      "onmouseup": true,
+      "onmousewheel": true,
+      "onoffline": true,
+      "ononline": true,
+      "onpagehide": true,
+      "onpageshow": true,
+      "onpause": true,
+      "onplay": true,
+      "onplaying": true,
+      "onpointercancel": true,
+      "onpointerdown": true,
+      "onpointerenter": true,
+      "onpointerleave": true,
+      "onpointermove": true,
+      "onpointerout": true,
+      "onpointerover": true,
+      "onpointerup": true,
+      "onpopstate": true,
+      "onprogress": true,
+      "onratechange": true,
+      "onrejectionhandled": true,
+      "onreset": true,
+      "onresize": true,
+      "onscroll": true,
+      "onsearch": true,
+      "onseeked": true,
+      "onseeking": true,
+      "onselect": true,
+      "onstalled": true,
+      "onstorage": true,
+      "onsubmit": true,
+      "onsuspend": true,
+      "ontimeupdate": true,
+      "ontoggle": true,
+      "ontransitionend": true,
+      "onunhandledrejection": true,
+      "onunload": true,
+      "onvolumechange": true,
+      "onwaiting": true,
+      "onwheel": true,
+      "open": false,
+      "openDatabase": false,
+      "opener": false,
+      "origin": false,
+      "outerHeight": false,
+      "outerWidth": false,
+      "pageXOffset": false,
+      "pageYOffset": false,
+      "parent": false,
+      "parseFloat": false,
+      "parseInt": false,
+      "performance": false,
+      "personalbar": false,
+      "postMessage": false,
+      "print": false,
+      "process": false,
+      "prompt": false,
+      "propertyIsEnumerable": false,
+      "queueMicrotask": false,
+      "registerProcessor": false,
+      "removeEventListener": false,
+      "reportError": false,
+      "requestAnimationFrame": false,
+      "requestIdleCallback": false,
+      "require": false,
+      "resizeBy": false,
+      "resizeTo": false,
+      "screen": false,
+      "screenLeft": false,
+      "screenTop": false,
+      "screenX": false,
+      "screenY": false,
+      "scroll": false,
+      "scrollBy": false,
+      "scrollTo": false,
+      "scrollX": false,
+      "scrollY": false,
+      "scrollbars": false,
+      "self": false,
+      "sessionStorage": false,
+      "setImmediate": false,
+      "setInterval": false,
+      "setTimeout": false,
+      "speechSynthesis": false,
+      "status": false,
+      "statusbar": false,
+      "stop": false,
+      "structuredClone": false,
+      "styleMedia": false,
+      "toLocaleString": false,
+      "toString": false,
+      "toolbar": false,
+      "top": false,
+      "undefined": false,
+      "unescape": false,
+      "valueOf": false,
+      "visualViewport": false,
+      "window": false
+    },
+    "rules": {
+      "@eslint-community/eslint-comments/no-unused-disable": [
+        2
+      ],
+      "@typescript-eslint/ban-ts-comment": [
+        2
+      ],
+      "@typescript-eslint/consistent-type-definitions": [
+        2,
+        "type"
+      ],
+      "@typescript-eslint/no-array-constructor": [
+        2
+      ],
+      "@typescript-eslint/no-duplicate-enum-values": [
+        1
+      ],
+      "@typescript-eslint/no-empty-object-type": [
+        2
+      ],
+      "@typescript-eslint/no-explicit-any": [
+        2
+      ],
+      "@typescript-eslint/no-extra-non-null-assertion": [
+        2
+      ],
+      "@typescript-eslint/no-misused-new": [
+        2
+      ],
+      "@typescript-eslint/no-namespace": [
+        2
+      ],
+      "@typescript-eslint/no-non-null-asserted-optional-chain": [
+        2
+      ],
+      "@typescript-eslint/no-require-imports": [
+        2
+      ],
+      "@typescript-eslint/no-shadow": [
+        2
+      ],
+      "@typescript-eslint/no-this-alias": [
+        2
+      ],
+      "@typescript-eslint/no-unnecessary-type-constraint": [
+        2
+      ],
+      "@typescript-eslint/no-unsafe-declaration-merging": [
+        2
+      ],
+      "@typescript-eslint/no-unsafe-function-type": [
+        2
+      ],
+      "@typescript-eslint/no-unused-expressions": [
+        2
+      ],
+      "@typescript-eslint/no-unused-vars": [
+        1,
+        {
+          "argsIgnorePattern": "^_",
+          "varsIgnorePattern": "^_",
+          "caughtErrorsIgnorePattern": "^_"
+        }
+      ],
+      "@typescript-eslint/no-wrapper-object-types": [
+        2
+      ],
+      "@typescript-eslint/prefer-as-const": [
+        2
+      ],
+      "@typescript-eslint/prefer-namespace-keyword": [
+        2
+      ],
+      "@typescript-eslint/triple-slash-reference": [
+        2
+      ],
+      "array-callback-return": [
+        2,
+        {
+          "allowImplicit": true,
+          "checkForEach": false,
+          "allowVoid": false
+        }
+      ],
+      "arrow-body-style": [
+        2,
+        "as-needed",
+        {
+          "requireReturnForObjectLiteral": false
+        }
+      ],
+      "block-scoped-var": [
+        2
+      ],
+      "camelcase": [
+        2,
+        {
+          "properties": "never",
+          "ignoreDestructuring": false,
+          "ignoreImports": false,
+          "ignoreGlobals": false
+        }
+      ],
+      "class-methods-use-this": [
+        2,
+        {
+          "exceptMethods": [
+            "render",
+            "getInitialState",
+            "getDefaultProps",
+            "getChildContext",
+            "componentWillMount",
+            "UNSAFE_componentWillMount",
+            "componentDidMount",
+            "componentWillReceiveProps",
+            "UNSAFE_componentWillReceiveProps",
+            "shouldComponentUpdate",
+            "componentWillUpdate",
+            "UNSAFE_componentWillUpdate",
+            "componentDidUpdate",
+            "componentWillUnmount",
+            "componentDidCatch",
+            "getSnapshotBeforeUpdate"
+          ],
+          "enforceForClassFields": true
+        }
+      ],
+      "consistent-return": [
+        2
+      ],
+      "default-case": [
+        2,
+        {
+          "commentPattern": "^no default$"
+        }
+      ],
+      "default-case-last": [
+        2
+      ],
+      "default-param-last": [
+        2
+      ],
+      "dot-notation": [
+        2,
+        {
+          "allowKeywords": true,
+          "allowPattern": ""
+        }
+      ],
+      "eqeqeq": [
+        2,
+        "always",
+        {
+          "null": "ignore"
+        }
+      ],
+      "for-direction": [
+        2
+      ],
+      "func-names": [
+        1
+      ],
+      "global-require": [
+        2
+      ],
+      "grouped-accessor-pairs": [
+        2
+      ],
+      "guard-for-in": [
+        2
+      ],
+      "import/export": [
+        2
+      ],
+      "import/extensions": [
+        2,
+        {
+          "ts": "never",
+          "tsx": "never"
+        }
+      ],
+      "import/first": [
+        2
+      ],
+      "import/named": [
+        2
+      ],
+      "import/newline-after-import": [
+        2
+      ],
+      "import/no-absolute-path": [
+        2
+      ],
+      "import/no-amd": [
+        2
+      ],
+      "import/no-cycle": [
+        2,
+        {
+          "maxDepth": "∞",
+          "ignoreExternal": false,
+          "allowUnsafeDynamicCyclicDependency": false,
+          "disableScc": false
+        }
+      ],
+      "import/no-duplicates": [
+        2
+      ],
+      "import/no-dynamic-require": [
+        2
+      ],
+      "import/no-import-module-exports": [
+        2,
+        {
+          "exceptions": []
+        }
+      ],
+      "import/no-mutable-exports": [
+        2
+      ],
+      "import/no-named-as-default": [
+        2
+      ],
+      "import/no-named-as-default-member": [
+        2
+      ],
+      "import/no-named-default": [
+        2
+      ],
+      "import/no-relative-packages": [
+        2
+      ],
+      "import/no-self-import": [
+        2
+      ],
+      "import/no-useless-path-segments": [
+        2,
+        {
+          "commonjs": true
+        }
+      ],
+      "import/no-webpack-loader-syntax": [
+        2
+      ],
+      "import/order": [
+        2,
+        {
+          "groups": [
+            [
+              "builtin",
+              "external",
+              "internal"
+            ]
+          ],
+          "distinctGroup": true,
+          "sortTypesGroup": false,
+          "named": false,
+          "warnOnUnassignedImports": false
+        }
+      ],
+      "jsx-a11y/alt-text": [
+        2,
+        {
+          "elements": [
+            "img",
+            "object",
+            "area",
+            "input[type=\"image\"]"
+          ],
+          "img": [],
+          "object": [],
+          "area": [],
+          "input[type=\"image\"]": []
+        }
+      ],
+      "jsx-a11y/anchor-has-content": [
+        2,
+        {
+          "components": []
+        }
+      ],
+      "jsx-a11y/anchor-is-valid": [
+        2,
+        {
+          "components": [
+            "Link"
+          ],
+          "specialLink": [
+            "to"
+          ],
+          "aspects": [
+            "noHref",
+            "invalidHref",
+            "preferButton"
+          ]
+        }
+      ],
+      "jsx-a11y/aria-activedescendant-has-tabindex": [
+        2
+      ],
+      "jsx-a11y/aria-props": [
+        2
+      ],
+      "jsx-a11y/aria-proptypes": [
+        2
+      ],
+      "jsx-a11y/aria-role": [
+        2,
+        {
+          "ignoreNonDOM": false
+        }
+      ],
+      "jsx-a11y/aria-unsupported-elements": [
+        2
+      ],
+      "jsx-a11y/control-has-associated-label": [
+        2,
+        {
+          "labelAttributes": [
+            "label"
+          ],
+          "controlComponents": [],
+          "ignoreElements": [
+            "audio",
+            "canvas",
+            "embed",
+            "input",
+            "textarea",
+            "tr",
+            "video"
+          ],
+          "ignoreRoles": [
+            "grid",
+            "listbox",
+            "menu",
+            "menubar",
+            "radiogroup",
+            "row",
+            "tablist",
+            "toolbar",
+            "tree",
+            "treegrid"
+          ],
+          "depth": 5
+        }
+      ],
+      "jsx-a11y/heading-has-content": [
+        2,
+        {
+          "components": [
+            ""
+          ]
+        }
+      ],
+      "jsx-a11y/html-has-lang": [
+        2
+      ],
+      "jsx-a11y/iframe-has-title": [
+        2
+      ],
+      "jsx-a11y/img-redundant-alt": [
+        2
+      ],
+      "jsx-a11y/interactive-supports-focus": [
+        2
+      ],
+      "jsx-a11y/label-has-associated-control": [
+        2,
+        {
+          "labelComponents": [],
+          "labelAttributes": [],
+          "controlComponents": [],
+          "assert": "both",
+          "depth": 25
+        }
+      ],
+      "jsx-a11y/lang": [
+        2
+      ],
+      "jsx-a11y/media-has-caption": [
+        2,
+        {
+          "audio": [],
+          "video": [],
+          "track": []
+        }
+      ],
+      "jsx-a11y/mouse-events-have-key-events": [
+        2
+      ],
+      "jsx-a11y/no-access-key": [
+        2
+      ],
+      "jsx-a11y/no-autofocus": [
+        2,
+        {
+          "ignoreNonDOM": true
+        }
+      ],
+      "jsx-a11y/no-distracting-elements": [
+        2,
+        {
+          "elements": [
+            "marquee",
+            "blink"
+          ]
+        }
+      ],
+      "jsx-a11y/no-interactive-element-to-noninteractive-role": [
+        2,
+        {
+          "tr": [
+            "none",
+            "presentation"
+          ]
+        }
+      ],
+      "jsx-a11y/no-noninteractive-element-interactions": [
+        2,
+        {
+          "handlers": [
+            "onClick",
+            "onMouseDown",
+            "onMouseUp",
+            "onKeyPress",
+            "onKeyDown",
+            "onKeyUp"
+          ]
+        }
+      ],
+      "jsx-a11y/no-noninteractive-element-to-interactive-role": [
+        2,
+        {
+          "ul": [
+            "listbox",
+            "menu",
+            "menubar",
+            "radiogroup",
+            "tablist",
+            "tree",
+            "treegrid"
+          ],
+          "ol": [
+            "listbox",
+            "menu",
+            "menubar",
+            "radiogroup",
+            "tablist",
+            "tree",
+            "treegrid"
+          ],
+          "li": [
+            "menuitem",
+            "option",
+            "row",
+            "tab",
+            "treeitem"
+          ],
+          "table": [
+            "grid"
+          ],
+          "td": [
+            "gridcell"
+          ]
+        }
+      ],
+      "jsx-a11y/no-noninteractive-tabindex": [
+        2,
+        {
+          "tags": [],
+          "roles": [
+            "tabpanel"
+          ]
+        }
+      ],
+      "jsx-a11y/no-redundant-roles": [
+        2
+      ],
+      "jsx-a11y/role-has-required-aria-props": [
+        2
+      ],
+      "jsx-a11y/role-supports-aria-props": [
+        2
+      ],
+      "jsx-a11y/scope": [
+        2
+      ],
+      "jsx-a11y/tabindex-no-positive": [
+        2
+      ],
+      "lines-around-directive": [
+        2,
+        {
+          "before": "always",
+          "after": "always"
+        }
+      ],
+      "lines-between-class-members": [
+        2,
+        "always",
+        {
+          "exceptAfterSingleLine": false
+        }
+      ],
+      "max-classes-per-file": [
+        2,
+        1
+      ],
+      "new-cap": [
+        2,
+        {
+          "newIsCap": true,
+          "newIsCapExceptions": [],
+          "capIsNew": false,
+          "capIsNewExceptions": [
+            "Immutable.Map",
+            "Immutable.Set",
+            "Immutable.List"
+          ],
+          "properties": true
+        }
+      ],
+      "no-alert": [
+        1
+      ],
+      "no-async-promise-executor": [
+        2
+      ],
+      "no-await-in-loop": [
+        2
+      ],
+      "no-bitwise": [
+        2
+      ],
+      "no-buffer-constructor": [
+        2
+      ],
+      "no-caller": [
+        2
+      ],
+      "no-case-declarations": [
+        2
+      ],
+      "no-compare-neg-zero": [
+        2
+      ],
+      "no-cond-assign": [
+        2,
+        "always"
+      ],
+      "no-console": [
+        1
+      ],
+      "no-constant-condition": [
+        1
+      ],
+      "no-constructor-return": [
+        2
+      ],
+      "no-continue": [
+        2
+      ],
+      "no-control-regex": [
+        2
+      ],
+      "no-debugger": [
+        2
+      ],
+      "no-delete-var": [
+        2
+      ],
+      "no-dupe-else-if": [
+        2
+      ],
+      "no-duplicate-case": [
+        2
+      ],
+      "no-else-return": [
+        2,
+        {
+          "allowElseIf": false
+        }
+      ],
+      "no-empty": [
+        2
+      ],
+      "no-empty-character-class": [
+        2
+      ],
+      "no-empty-function": [
+        2,
+        {
+          "allow": [
+            "arrowFunctions",
+            "functions",
+            "methods"
+          ]
+        }
+      ],
+      "no-empty-pattern": [
+        2
+      ],
+      "no-eval": [
+        2
+      ],
+      "no-ex-assign": [
+        2
+      ],
+      "no-extend-native": [
+        2
+      ],
+      "no-extra-bind": [
+        2
+      ],
+      "no-extra-boolean-cast": [
+        2
+      ],
+      "no-extra-label": [
+        2
+      ],
+      "no-fallthrough": [
+        2
+      ],
+      "no-global-assign": [
+        2,
+        {
+          "exceptions": []
+        }
+      ],
+      "no-implied-eval": [
+        2
+      ],
+      "no-inner-declarations": [
+        2
+      ],
+      "no-invalid-regexp": [
+        2
+      ],
+      "no-irregular-whitespace": [
+        2
+      ],
+      "no-iterator": [
+        2
+      ],
+      "no-label-var": [
+        2
+      ],
+      "no-labels": [
+        2,
+        {
+          "allowLoop": false,
+          "allowSwitch": false
+        }
+      ],
+      "no-lone-blocks": [
+        2
+      ],
+      "no-lonely-if": [
+        2
+      ],
+      "no-loop-func": [
+        2
+      ],
+      "no-loss-of-precision": [
+        2
+      ],
+      "no-misleading-character-class": [
+        2
+      ],
+      "no-multi-assign": [
+        2
+      ],
+      "no-multi-str": [
+        2
+      ],
+      "no-nested-ternary": [
+        2
+      ],
+      "no-new": [
+        2
+      ],
+      "no-new-func": [
+        2
+      ],
+      "no-new-object": [
+        2
+      ],
+      "no-new-require": [
+        2
+      ],
+      "no-new-wrappers": [
+        2
+      ],
+      "no-nonoctal-decimal-escape": [
+        2
+      ],
+      "no-octal": [
+        2
+      ],
+      "no-octal-escape": [
+        2
+      ],
+      "no-param-reassign": [
+        2,
+        {
+          "props": true,
+          "ignorePropertyModificationsFor": [
+            "acc",
+            "accumulator",
+            "e",
+            "ctx",
+            "context",
+            "req",
+            "request",
+            "res",
+            "response",
+            "$scope",
+            "staticContext"
+          ]
+        }
+      ],
+      "no-path-concat": [
+        2
+      ],
+      "no-plusplus": [
+        2
+      ],
+      "no-promise-executor-return": [
+        2
+      ],
+      "no-proto": [
+        2
+      ],
+      "no-prototype-builtins": [
+        2
+      ],
+      "no-regex-spaces": [
+        2
+      ],
+      "no-restricted-globals": [
+        2,
+        {
+          "name": "isFinite",
+          "message": "Use Number.isFinite instead https://github.com/airbnb/javascript#standard-library--isfinite"
+        },
+        {
+          "name": "isNaN",
+          "message": "Use Number.isNaN instead https://github.com/airbnb/javascript#standard-library--isnan"
+        },
+        "addEventListener",
+        "blur",
+        "close",
+        "closed",
+        "confirm",
+        "defaultStatus",
+        "defaultstatus",
+        "event",
+        "external",
+        "find",
+        "focus",
+        "frameElement",
+        "frames",
+        "history",
+        "innerHeight",
+        "innerWidth",
+        "length",
+        "location",
+        "locationbar",
+        "menubar",
+        "moveBy",
+        "moveTo",
+        "name",
+        "onblur",
+        "onerror",
+        "onfocus",
+        "onload",
+        "onresize",
+        "onunload",
+        "open",
+        "opener",
+        "opera",
+        "outerHeight",
+        "outerWidth",
+        "pageXOffset",
+        "pageYOffset",
+        "parent",
+        "print",
+        "removeEventListener",
+        "resizeBy",
+        "resizeTo",
+        "screen",
+        "screenLeft",
+        "screenTop",
+        "screenX",
+        "screenY",
+        "scroll",
+        "scrollbars",
+        "scrollBy",
+        "scrollTo",
+        "scrollX",
+        "scrollY",
+        "self",
+        "status",
+        "statusbar",
+        "stop",
+        "toolbar",
+        "top"
+      ],
+      "no-restricted-properties": [
+        2,
+        {
+          "object": "arguments",
+          "property": "callee",
+          "message": "arguments.callee is deprecated"
+        },
+        {
+          "object": "global",
+          "property": "isFinite",
+          "message": "Please use Number.isFinite instead"
+        },
+        {
+          "object": "self",
+          "property": "isFinite",
+          "message": "Please use Number.isFinite instead"
+        },
+        {
+          "object": "window",
+          "property": "isFinite",
+          "message": "Please use Number.isFinite instead"
+        },
+        {
+          "object": "global",
+          "property": "isNaN",
+          "message": "Please use Number.isNaN instead"
+        },
+        {
+          "object": "self",
+          "property": "isNaN",
+          "message": "Please use Number.isNaN instead"
+        },
+        {
+          "object": "window",
+          "property": "isNaN",
+          "message": "Please use Number.isNaN instead"
+        },
+        {
+          "property": "__defineGetter__",
+          "message": "Please use Object.defineProperty instead."
+        },
+        {
+          "property": "__defineSetter__",
+          "message": "Please use Object.defineProperty instead."
+        },
+        {
+          "object": "Math",
+          "property": "pow",
+          "message": "Use the exponentiation operator (**) instead."
+        }
+      ],
+      "no-return-assign": [
+        2,
+        "always"
+      ],
+      "no-return-await": [
+        2
+      ],
+      "no-script-url": [
+        2
+      ],
+      "no-self-assign": [
+        2,
+        {
+          "props": true
+        }
+      ],
+      "no-self-compare": [
+        2
+      ],
+      "no-sequences": [
+        2
+      ],
+      "no-shadow-restricted-names": [
+        2
+      ],
+      "no-sparse-arrays": [
+        2
+      ],
+      "no-template-curly-in-string": [
+        2
+      ],
+      "no-throw-literal": [
+        2
+      ],
+      "no-undef-init": [
+        2
+      ],
+      "no-underscore-dangle": [
+        2,
+        {
+          "allow": [
+            "__REDUX_DEVTOOLS_EXTENSION_COMPOSE__"
+          ],
+          "allowAfterThis": false,
+          "allowAfterSuper": false,
+          "enforceInMethodNames": true,
+          "allowAfterThisConstructor": false,
+          "allowFunctionParams": true,
+          "enforceInClassFields": false,
+          "allowInArrayDestructuring": true,
+          "allowInObjectDestructuring": true
+        }
+      ],
+      "no-unneeded-ternary": [
+        2,
+        {
+          "defaultAssignment": false
+        }
+      ],
+      "no-unreachable-loop": [
+        2,
+        {
+          "ignore": []
+        }
+      ],
+      "no-unsafe-finally": [
+        2
+      ],
+      "no-unsafe-optional-chaining": [
+        2,
+        {
+          "disallowArithmeticOperators": true
+        }
+      ],
+      "no-unused-labels": [
+        2
+      ],
+      "no-use-before-define": [
+        2,
+        {
+          "functions": true,
+          "classes": true,
+          "variables": true
+        }
+      ],
+      "no-useless-backreference": [
+        2
+      ],
+      "no-useless-catch": [
+        2
+      ],
+      "no-useless-computed-key": [
+        2
+      ],
+      "no-useless-concat": [
+        2
+      ],
+      "no-useless-constructor": [
+        2
+      ],
+      "no-useless-escape": [
+        2
+      ],
+      "no-useless-rename": [
+        2,
+        {
+          "ignoreDestructuring": false,
+          "ignoreImport": false,
+          "ignoreExport": false
+        }
+      ],
+      "no-useless-return": [
+        2
+      ],
+      "no-var": [
+        2
+      ],
+      "no-void": [
+        2
+      ],
+      "object-shorthand": [
+        2,
+        "always",
+        {
+          "ignoreConstructors": false,
+          "avoidQuotes": true
+        }
+      ],
+      "one-var": [
+        2,
+        "never"
+      ],
+      "operator-assignment": [
+        2,
+        "always"
+      ],
+      "prefer-arrow-callback": [
+        2,
+        {
+          "allowNamedFunctions": false,
+          "allowUnboundThis": true
+        }
+      ],
+      "prefer-const": [
+        2,
+        {
+          "destructuring": "any",
+          "ignoreReadBeforeAssign": true
+        }
+      ],
+      "prefer-destructuring": [
+        2,
+        {
+          "VariableDeclarator": {
+            "array": false,
+            "object": true
+          },
+          "AssignmentExpression": {
+            "array": true,
+            "object": false
+          }
+        },
+        {
+          "enforceForRenamedProperties": false
+        }
+      ],
+      "prefer-exponentiation-operator": [
+        2
+      ],
+      "prefer-numeric-literals": [
+        2
+      ],
+      "prefer-object-spread": [
+        2
+      ],
+      "prefer-promise-reject-errors": [
+        2,
+        {
+          "allowEmptyReject": true
+        }
+      ],
+      "prefer-regex-literals": [
+        2,
+        {
+          "disallowRedundantWrapping": true
+        }
+      ],
+      "prefer-rest-params": [
+        2
+      ],
+      "prefer-spread": [
+        2
+      ],
+      "prefer-template": [
+        2
+      ],
+      "prettier/prettier": [
+        2,
+        {
+          "endOfLine": "auto"
+        }
+      ],
+      "radix": [
+        2
+      ],
+      "react/button-has-type": [
+        2,
+        {
+          "button": true,
+          "submit": true,
+          "reset": false
+        }
+      ],
+      "react/default-props-match-prop-types": [
+        2,
+        {
+          "allowRequiredDefaults": false
+        }
+      ],
+      "react/destructuring-assignment": [
+        2,
+        "always"
+      ],
+      "react/display-name": [
+        2,
+        {
+          "ignoreTranspilerName": false
+        }
+      ],
+      "react/forbid-foreign-prop-types": [
+        1,
+        {
+          "allowInPropTypes": true
+        }
+      ],
+      "react/forbid-prop-types": [
+        2,
+        {
+          "forbid": [
+            "any",
+            "array",
+            "object"
+          ],
+          "checkContextTypes": true,
+          "checkChildContextTypes": true
+        }
+      ],
+      "react/jsx-boolean-value": [
+        2,
+        "never",
+        {
+          "always": []
+        }
+      ],
+      "react/jsx-curly-brace-presence": [
+        2,
+        {
+          "props": "never",
+          "children": "never"
+        }
+      ],
+      "react/jsx-fragments": [
+        2,
+        "syntax"
+      ],
+      "react/jsx-key": [
+        2
+      ],
+      "react/jsx-no-bind": [
+        2,
+        {
+          "ignoreRefs": true,
+          "allowArrowFunctions": true,
+          "allowFunctions": false,
+          "allowBind": false,
+          "ignoreDOMComponents": true
+        }
+      ],
+      "react/jsx-no-comment-textnodes": [
+        2
+      ],
+      "react/jsx-no-constructed-context-values": [
+        2
+      ],
+      "react/jsx-no-duplicate-props": [
+        2,
+        {
+          "ignoreCase": true
+        }
+      ],
+      "react/jsx-no-script-url": [
+        2,
+        [
+          {
+            "name": "Link",
+            "props": [
+              "to"
+            ]
+          }
+        ]
+      ],
+      "react/jsx-no-target-blank": [
+        2,
+        {
+          "enforceDynamicLinks": "always",
+          "links": true,
+          "forms": false
+        }
+      ],
+      "react/jsx-no-useless-fragment": [
+        2,
+        {
+          "allowExpressions": true
+        }
+      ],
+      "react/jsx-pascal-case": [
+        2,
+        {
+          "allowAllCaps": true,
+          "ignore": []
+        }
+      ],
+      "react/jsx-props-no-spreading": [
+        2,
+        {
+          "html": "enforce",
+          "custom": "enforce",
+          "explicitSpread": "ignore",
+          "exceptions": []
+        }
+      ],
+      "react/jsx-sort-props": [
+        2,
+        {
+          "ignoreCase": true,
+          "reservedFirst": true,
+          "multiline": "ignore",
+          "locale": "auto"
+        }
+      ],
+      "react/jsx-uses-react": [
+        2
+      ],
+      "react/jsx-uses-vars": [
+        2
+      ],
+      "react/no-access-state-in-setstate": [
+        2
+      ],
+      "react/no-array-index-key": [
+        2
+      ],
+      "react/no-arrow-function-lifecycle": [
+        2
+      ],
+      "react/no-children-prop": [
+        2
+      ],
+      "react/no-danger": [
+        1
+      ],
+      "react/no-danger-with-children": [
+        2
+      ],
+      "react/no-deprecated": [
+        2
+      ],
+      "react/no-did-update-set-state": [
+        2
+      ],
+      "react/no-direct-mutation-state": [
+        2
+      ],
+      "react/no-find-dom-node": [
+        2
+      ],
+      "react/no-invalid-html-attribute": [
+        2
+      ],
+      "react/no-is-mounted": [
+        2
+      ],
+      "react/no-namespace": [
+        2
+      ],
+      "react/no-redundant-should-component-update": [
+        2
+      ],
+      "react/no-render-return-value": [
+        2
+      ],
+      "react/no-string-refs": [
+        2
+      ],
+      "react/no-this-in-sfc": [
+        2
+      ],
+      "react/no-typos": [
+        2
+      ],
+      "react/no-unescaped-entities": [
+        2
+      ],
+      "react/no-unknown-property": [
+        2
+      ],
+      "react/no-unstable-nested-components": [
+        2
+      ],
+      "react/no-unused-class-component-methods": [
+        2
+      ],
+      "react/no-unused-state": [
+        2
+      ],
+      "react/no-will-update-set-state": [
+        2
+      ],
+      "react/prefer-es6-class": [
+        2,
+        "always"
+      ],
+      "react/prefer-exact-props": [
+        2
+      ],
+      "react/prefer-stateless-function": [
+        2,
+        {
+          "ignorePureComponents": true
+        }
+      ],
+      "react/prop-types": [
+        2,
+        {
+          "ignore": [],
+          "customValidators": [],
+          "skipUndeclared": false
+        }
+      ],
+      "react/require-render-return": [
+        2
+      ],
+      "react/self-closing-comp": [
+        2
+      ],
+      "react/sort-comp": [
+        2,
+        {
+          "order": [
+            "static-variables",
+            "static-methods",
+            "instance-variables",
+            "lifecycle",
+            "/^handle.+$/",
+            "/^on.+$/",
+            "getters",
+            "setters",
+            "/^(get|set)(?!(InitialState$|DefaultProps$|ChildContext$)).+$/",
+            "instance-methods",
+            "everything-else",
+            "rendering"
+          ],
+          "groups": {
+            "lifecycle": [
+              "displayName",
+              "propTypes",
+              "contextTypes",
+              "childContextTypes",
+              "mixins",
+              "statics",
+              "defaultProps",
+              "constructor",
+              "getDefaultProps",
+              "getInitialState",
+              "state",
+              "getChildContext",
+              "getDerivedStateFromProps",
+              "componentWillMount",
+              "UNSAFE_componentWillMount",
+              "componentDidMount",
+              "componentWillReceiveProps",
+              "UNSAFE_componentWillReceiveProps",
+              "shouldComponentUpdate",
+              "componentWillUpdate",
+              "UNSAFE_componentWillUpdate",
+              "getSnapshotBeforeUpdate",
+              "componentDidUpdate",
+              "componentDidCatch",
+              "componentWillUnmount"
+            ],
+            "rendering": [
+              "/^render.+$/",
+              "render"
+            ]
+          }
+        }
+      ],
+      "react/state-in-constructor": [
+        2,
+        "always"
+      ],
+      "react/static-property-placement": [
+        2,
+        "property assignment"
+      ],
+      "react/style-prop-object": [
+        2
+      ],
+      "react/void-dom-elements-no-children": [
+        2
+      ],
+      "simple-import-sort/exports": [
+        2
+      ],
+      "simple-import-sort/imports": [
+        2,
+        {
+          "groups": [
+            [
+              "^\\u0000[^.]",
+              "^react(-dom)?$",
+              "^prop-types",
+              "^\\w",
+              "^@"
+            ],
+            [
+              "^[~]",
+              "^fixtures",
+              "^\\.\\.(?!/?$)",
+              "^\\.\\./?$",
+              "^\\./(?=.*/)(?!/?$)",
+              "^\\.(?!/?$)",
+              "^\\./?$",
+              "^\\u0000\\."
+            ]
+          ]
+        }
+      ],
+      "spaced-comment": [
+        2,
+        "always",
+        {
+          "line": {
+            "exceptions": [
+              "-",
+              "+"
+            ],
+            "markers": [
+              "=",
+              "!",
+              "/"
+            ]
+          },
+          "block": {
+            "exceptions": [
+              "-",
+              "+"
+            ],
+            "markers": [
+              "=",
+              "!",
+              ":",
+              "::"
+            ],
+            "balanced": true
+          }
+        }
+      ],
+      "strict": [
+        2,
+        "never"
+      ],
+      "symbol-description": [
+        2
+      ],
+      "unicode-bom": [
+        2,
+        "never"
+      ],
+      "use-isnan": [
+        2
+      ],
+      "valid-typeof": [
+        2,
+        {
+          "requireStringLiterals": true
+        }
+      ],
+      "vars-on-top": [
+        2
+      ],
+      "yoda": [
+        2
+      ]
+    }
+  },
+  "files": {
+    "ambient.d.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/consistent-type-definitions",
+          "severity": 2,
+          "line": 2,
+          "column": 13,
+          "endLine": 2,
+          "endColumn": 18,
+          "message": "Use a `type` instead of an `interface`.",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "browser.js": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 3,
+          "column": 28,
+          "endLine": 3,
+          "endColumn": 38,
+          "message": "'URLPattern' is not defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 8,
+          "column": 1,
+          "endLine": 8,
+          "endColumn": 11,
+          "message": "'navigation' is not defined.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "calls.test.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "afterAll": false,
+        "afterEach": false,
+        "beforeAll": false,
+        "beforeEach": false,
+        "describe": false,
+        "expect": false,
+        "fit": false,
+        "it": false,
+        "jest": false,
+        "test": false,
+        "xdescribe": false,
+        "xit": false,
+        "xtest": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "jest": {
+          "version": 29
+        },
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "**/*.test.+(js|jsx|ts|tsx)",
+              "**/*.spec.+(js|jsx|ts|tsx)"
+            ]
+          }
+        ],
+        "jest/expect-expect": [
+          1
+        ],
+        "jest/no-alias-methods": [
+          2
+        ],
+        "jest/no-commented-out-tests": [
+          1
+        ],
+        "jest/no-conditional-expect": [
+          2
+        ],
+        "jest/no-deprecated-functions": [
+          2
+        ],
+        "jest/no-disabled-tests": [
+          1
+        ],
+        "jest/no-done-callback": [
+          2
+        ],
+        "jest/no-export": [
+          2
+        ],
+        "jest/no-focused-tests": [
+          2
+        ],
+        "jest/no-identical-title": [
+          2
+        ],
+        "jest/no-interpolation-in-snapshots": [
+          2
+        ],
+        "jest/no-jasmine-globals": [
+          2
+        ],
+        "jest/no-mocks-import": [
+          2
+        ],
+        "jest/no-standalone-expect": [
+          2
+        ],
+        "jest/no-test-prefixes": [
+          2
+        ],
+        "jest/prefer-to-be": [
+          2
+        ],
+        "jest/prefer-to-contain": [
+          2
+        ],
+        "jest/prefer-to-have-length": [
+          2
+        ],
+        "jest/valid-describe-callback": [
+          2
+        ],
+        "jest/valid-expect": [
+          2
+        ],
+        "jest/valid-expect-in-promise": [
+          2
+        ],
+        "jest/valid-title": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "jest/valid-expect-in-promise",
+          "severity": 2,
+          "line": 9,
+          "column": 11,
+          "endLine": 11,
+          "endColumn": 7,
+          "message": "This promise should either be returned or awaited to ensure the expects in its chain are called",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/valid-expect-in-promise",
+          "severity": 2,
+          "line": 12,
+          "column": 11,
+          "endLine": 14,
+          "endColumn": 7,
+          "message": "This promise should either be returned or awaited to ensure the expects in its chain are called",
+          "fixable": false
+        },
+        {
+          "ruleId": "prefer-const",
+          "severity": 2,
+          "line": 17,
+          "column": 5,
+          "endLine": 17,
+          "endColumn": 11,
+          "message": "'result' is never reassigned. Use 'const' instead.",
+          "fixable": false
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 23,
+          "column": 24,
+          "endLine": 23,
+          "endColumn": 47,
+          "message": "Replace `.resolves.toEqual(null)` with `⏎······.resolves.toEqual(null)⏎······`",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/prefer-to-be",
+          "severity": 2,
+          "line": 23,
+          "column": 34,
+          "endLine": 23,
+          "endColumn": 41,
+          "message": "Use `toBeNull` instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/prefer-to-be",
+          "severity": 2,
+          "line": 23,
+          "column": 34,
+          "endLine": 23,
+          "endColumn": 41,
+          "message": "Use `toBeNull` instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/valid-expect-in-promise",
+          "severity": 2,
+          "line": 24,
+          "column": 5,
+          "endLine": 24,
+          "endColumn": 52,
+          "message": "This promise should either be returned or awaited to ensure the expects in its chain are called",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/valid-expect",
+          "severity": 2,
+          "line": 24,
+          "column": 5,
+          "endLine": 24,
+          "endColumn": 51,
+          "message": "Async assertions must be awaited or returned",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/valid-expect",
+          "severity": 2,
+          "line": 24,
+          "column": 5,
+          "endLine": 24,
+          "endColumn": 51,
+          "message": "Async assertions must be awaited or returned",
+          "fixable": true
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 24,
+          "column": 18,
+          "endLine": 24,
+          "endColumn": 37,
+          "message": "Replace `.resolves.toBe('a')` with `⏎······.resolves.toBe('a')⏎······`",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/prefer-to-have-length",
+          "severity": 2,
+          "line": 29,
+          "column": 26,
+          "endLine": 29,
+          "endColumn": 30,
+          "message": "Use toHaveLength() instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/prefer-to-have-length",
+          "severity": 2,
+          "line": 30,
+          "column": 24,
+          "endLine": 30,
+          "endColumn": 30,
+          "message": "Use toHaveLength() instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "dot-notation",
+          "severity": 2,
+          "line": 30,
+          "column": 24,
+          "endLine": 30,
+          "endColumn": 30,
+          "message": "[\"toBe\"] is better written in dot notation.",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/expect-expect",
+          "severity": 1,
+          "line": 33,
+          "column": 3,
+          "endLine": 36,
+          "endColumn": 4,
+          "message": "Test has no assertions",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "comments.json": {
+      "parser": "jsonc-eslint-parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 4,
+          "column": 3,
+          "endLine": 4,
+          "endColumn": 11,
+          "message": "Replace `'single'` with `\"single\"`",
+          "fixable": true
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 5,
+          "column": 3,
+          "endLine": 5,
+          "endColumn": 37,
+          "message": "Replace `unquoted:·[null,·true,·\"\\u0041\",],` with `\"unquoted\":·[null,·true,·\"\\u0041\"]`",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "component.stories.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ],
+        "storybook/await-interactions": [
+          2
+        ],
+        "storybook/context-in-play-function": [
+          2
+        ],
+        "storybook/default-exports": [
+          2
+        ],
+        "storybook/hierarchy-separator": [
+          1
+        ],
+        "storybook/no-redundant-story-name": [
+          1
+        ],
+        "storybook/no-renderer-packages": [
+          2
+        ],
+        "storybook/prefer-pascal-case": [
+          1
+        ],
+        "storybook/story-exports": [
+          2
+        ],
+        "storybook/use-storybook-expect": [
+          2
+        ],
+        "storybook/use-storybook-testing-library": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "storybook/default-exports",
+          "severity": 2,
+          "line": 5,
+          "column": 1,
+          "endLine": 5,
+          "endColumn": 65,
+          "message": "The file should have a default export.",
+          "fixable": true
+        },
+        {
+          "ruleId": "storybook/prefer-pascal-case",
+          "severity": 1,
+          "line": 7,
+          "column": 14,
+          "endLine": 7,
+          "endColumn": 21,
+          "message": "The story should use PascalCase notation: primary",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "component.story.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [],
+      "suppressed": []
+    },
+    "component.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "import/no-duplicates",
+          "severity": 2,
+          "line": 1,
+          "column": 26,
+          "endLine": 1,
+          "endColumn": 33,
+          "message": "'react' imported multiple times.",
+          "fixable": true
+        },
+        {
+          "ruleId": "import/no-duplicates",
+          "severity": 2,
+          "line": 2,
+          "column": 19,
+          "endLine": 2,
+          "endColumn": 26,
+          "message": "'react' imported multiple times.",
+          "fixable": false
+        },
+        {
+          "ruleId": "jsx-a11y/alt-text",
+          "severity": 2,
+          "line": 10,
+          "column": 7,
+          "endLine": 10,
+          "endColumn": 26,
+          "message": "img elements must have an alt prop, either with meaningful text, or an empty string for decorative images.",
+          "fixable": false
+        },
+        {
+          "ruleId": "jsx-a11y/anchor-is-valid",
+          "severity": 2,
+          "line": 11,
+          "column": 7,
+          "endLine": 11,
+          "endColumn": 19,
+          "message": "The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md",
+          "fixable": false
+        },
+        {
+          "ruleId": "react/jsx-sort-props",
+          "severity": 2,
+          "line": 12,
+          "column": 31,
+          "endLine": 12,
+          "endColumn": 40,
+          "message": "Props should be sorted alphabetically",
+          "fixable": true
+        },
+        {
+          "ruleId": "react/jsx-sort-props",
+          "severity": 2,
+          "line": 12,
+          "column": 45,
+          "endLine": 12,
+          "endColumn": 47,
+          "message": "Props should be sorted alphabetically",
+          "fixable": true
+        },
+        {
+          "ruleId": "react/no-array-index-key",
+          "severity": 2,
+          "line": 14,
+          "column": 22,
+          "endLine": 14,
+          "endColumn": 27,
+          "message": "Do not use Array index in keys",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "config.mts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "severity": 2,
+          "line": 1,
+          "column": 26,
+          "endLine": 1,
+          "endColumn": 29,
+          "message": "Unexpected any. Specify a different type.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "crlf.js": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 1,
+          "column": 15,
+          "endLine": 1,
+          "endColumn": 18,
+          "message": "Replace `\"a\"` with `'a'`",
+          "fixable": true
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 3,
+          "column": 1,
+          "endLine": 5,
+          "endColumn": 2,
+          "message": "Replace `␍⏎const··second·=·[first,␍⏎·` with `const·second·=·[first,`",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "data.json": {
+      "parser": "jsonc-eslint-parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [],
+      "suppressed": []
+    },
+    "directives.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 1,
+          "column": 19,
+          "endLine": 1,
+          "endColumn": 27,
+          "message": "'no-alert' rule is disabled but never reported.",
+          "fixable": true
+        },
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 4,
+          "column": 18,
+          "endLine": 4,
+          "endColumn": 28,
+          "message": "'no-bitwise' rule is disabled but never reported.",
+          "fixable": true
+        },
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 6,
+          "column": 1,
+          "endLine": 6,
+          "endColumn": 28,
+          "message": "ESLint rules are disabled but never reported.",
+          "fixable": true
+        },
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 9,
+          "column": 49,
+          "endLine": 9,
+          "endColumn": 59,
+          "message": "'no-bitwise' rule is disabled but never reported.",
+          "fixable": true
+        },
+        {
+          "ruleId": "some-plugin/not-a-rule",
+          "severity": 2,
+          "line": 11,
+          "column": 1,
+          "endLine": 11,
+          "endColumn": 51,
+          "message": "Definition for rule 'some-plugin/not-a-rule' was not found.",
+          "fixable": false
+        },
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 16,
+          "column": 19,
+          "endLine": 16,
+          "endColumn": 30,
+          "message": "'no-plusplus' rule is disabled but never reported.",
+          "fixable": true
+        }
+      ],
+      "suppressed": [
+        {
+          "ruleId": "no-console",
+          "severity": 1,
+          "line": 2,
+          "column": 1,
+          "endLine": 2,
+          "endColumn": 12,
+          "message": "Unexpected console statement.",
+          "fixable": false
+        }
+      ]
+    },
+    "document.mdx": {
+      "parser": "eslint-mdx",
+      "globals": {
+        "React": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "mdx/code-blocks": true,
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "mdx/remark": [
+          1
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-unused-expressions": [
+          2,
+          {
+            "allowShortCircuit": false,
+            "allowTernary": false,
+            "allowTaggedTemplates": false,
+            "enforceForJSX": false
+          }
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-no-undef": [
+          2,
+          {
+            "allowGlobals": true
+          }
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "react/jsx-no-undef",
+          "severity": 2,
+          "line": 7,
+          "column": 2,
+          "endLine": 7,
+          "endColumn": 11,
+          "message": "'Undefined' is not defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 7,
+          "column": 2,
+          "endLine": 7,
+          "endColumn": 11,
+          "message": "'Undefined' is not defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 9,
+          "column": 2,
+          "endLine": 9,
+          "endColumn": 14,
+          "message": "'unknownValue' is not defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 12,
+          "column": 15,
+          "endLine": 12,
+          "endColumn": 15,
+          "message": "Insert `;`",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "factory.stories.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ],
+        "storybook/await-interactions": [
+          2
+        ],
+        "storybook/context-in-play-function": [
+          2
+        ],
+        "storybook/default-exports": [
+          2
+        ],
+        "storybook/hierarchy-separator": [
+          1
+        ],
+        "storybook/no-redundant-story-name": [
+          1
+        ],
+        "storybook/no-renderer-packages": [
+          2
+        ],
+        "storybook/prefer-pascal-case": [
+          1
+        ],
+        "storybook/story-exports": [
+          2
+        ],
+        "storybook/use-storybook-expect": [
+          2
+        ],
+        "storybook/use-storybook-testing-library": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "simple-import-sort/imports",
+          "severity": 2,
+          "line": 1,
+          "column": 1,
+          "endLine": 3,
+          "endColumn": 41,
+          "message": "Run autofix to sort these imports!",
+          "fixable": true
+        },
+        {
+          "ruleId": "storybook/prefer-pascal-case",
+          "severity": 1,
+          "line": 9,
+          "column": 14,
+          "endLine": 9,
+          "endColumn": 20,
+          "message": "The story should use PascalCase notation: helper",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "flow.cy.js": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "Cypress": false,
+        "after": false,
+        "afterEach": false,
+        "assert": false,
+        "before": false,
+        "beforeEach": false,
+        "chai": false,
+        "context": false,
+        "cy": false,
+        "describe": false,
+        "expect": false,
+        "it": false,
+        "mocha": false,
+        "run": false,
+        "setup": false,
+        "specify": false,
+        "suite": false,
+        "suiteSetup": false,
+        "suiteTeardown": false,
+        "teardown": false,
+        "test": false,
+        "xcontext": false,
+        "xdescribe": false,
+        "xit": false,
+        "xspecify": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "cypress/no-assigning-return-values": [
+          2
+        ],
+        "cypress/no-async-tests": [
+          2
+        ],
+        "cypress/no-unnecessary-waiting": [
+          2
+        ],
+        "cypress/unsafe-to-chain-command": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "cypress/no-unnecessary-waiting",
+          "severity": 2,
+          "line": 3,
+          "column": 5,
+          "endLine": 3,
+          "endColumn": 17,
+          "message": "Do not wait for arbitrary time periods",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 5,
+          "column": 5,
+          "endLine": 5,
+          "endColumn": 9,
+          "message": "'jest' is not defined.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "flow.cy.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "Cypress": false,
+        "after": false,
+        "afterEach": false,
+        "assert": false,
+        "before": false,
+        "beforeEach": false,
+        "chai": false,
+        "context": false,
+        "cy": false,
+        "describe": false,
+        "expect": false,
+        "it": false,
+        "mocha": false,
+        "run": false,
+        "setup": false,
+        "specify": false,
+        "suite": false,
+        "suiteSetup": false,
+        "suiteTeardown": false,
+        "teardown": false,
+        "test": false,
+        "xcontext": false,
+        "xdescribe": false,
+        "xit": false,
+        "xspecify": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "cypress/no-assigning-return-values": [
+          2
+        ],
+        "cypress/no-async-tests": [
+          2
+        ],
+        "cypress/no-unnecessary-waiting": [
+          2
+        ],
+        "cypress/unsafe-to-chain-command": [
+          2
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "cypress/no-async-tests",
+          "severity": 2,
+          "line": 2,
+          "column": 3,
+          "endLine": 6,
+          "endColumn": 5,
+          "message": "Avoid using async functions with Cypress tests",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-async-tests",
+          "severity": 2,
+          "line": 2,
+          "column": 3,
+          "endLine": 6,
+          "endColumn": 5,
+          "message": "Avoid using async functions with Cypress tests",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-assigning-return-values",
+          "severity": 2,
+          "line": 3,
+          "column": 5,
+          "endLine": 3,
+          "endColumn": 37,
+          "message": "Do not assign the return value of a Cypress command",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-unnecessary-waiting",
+          "severity": 2,
+          "line": 4,
+          "column": 5,
+          "endLine": 4,
+          "endColumn": 17,
+          "message": "Do not wait for arbitrary time periods",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "helper.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "no-empty-function",
+          "severity": 2,
+          "line": 2,
+          "column": 35,
+          "endLine": 2,
+          "endColumn": 37,
+          "message": "Unexpected empty generator function 'emptyGenerator'.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "interactions.stories.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ],
+        "storybook/await-interactions": [
+          2
+        ],
+        "storybook/context-in-play-function": [
+          2
+        ],
+        "storybook/default-exports": [
+          2
+        ],
+        "storybook/hierarchy-separator": [
+          1
+        ],
+        "storybook/no-redundant-story-name": [
+          1
+        ],
+        "storybook/no-renderer-packages": [
+          2
+        ],
+        "storybook/prefer-pascal-case": [
+          1
+        ],
+        "storybook/story-exports": [
+          2
+        ],
+        "storybook/use-storybook-expect": [
+          2
+        ],
+        "storybook/use-storybook-testing-library": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "simple-import-sort/imports",
+          "severity": 2,
+          "line": 1,
+          "column": 1,
+          "endLine": 3,
+          "endColumn": 44,
+          "message": "Run autofix to sort these imports!",
+          "fixable": true
+        },
+        {
+          "ruleId": "import/order",
+          "severity": 2,
+          "line": 3,
+          "column": 1,
+          "endLine": 3,
+          "endColumn": 44,
+          "message": "`storybook/test` import should occur before import of `./component`",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "module.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "simple-import-sort/imports",
+          "severity": 2,
+          "line": 1,
+          "column": 1,
+          "endLine": 2,
+          "endColumn": 35,
+          "message": "Run autofix to sort these imports!",
+          "fixable": true
+        },
+        {
+          "ruleId": "@typescript-eslint/consistent-type-definitions",
+          "severity": 2,
+          "line": 4,
+          "column": 11,
+          "endLine": 4,
+          "endColumn": 16,
+          "message": "Use a `type` instead of an `interface`.",
+          "fixable": true
+        },
+        {
+          "ruleId": "@typescript-eslint/no-duplicate-enum-values",
+          "severity": 1,
+          "line": 10,
+          "column": 3,
+          "endLine": 10,
+          "endColumn": 18,
+          "message": "Duplicate enum member value red.",
+          "fixable": false
+        },
+        {
+          "ruleId": "@eslint-community/eslint-comments/no-unused-disable",
+          "severity": 2,
+          "line": 15,
+          "column": 29,
+          "endLine": 15,
+          "endColumn": 37,
+          "message": "'no-alert' rule is disabled but never reported.",
+          "fixable": true
+        },
+        {
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "severity": 1,
+          "line": 25,
+          "column": 36,
+          "endLine": 25,
+          "endColumn": 42,
+          "message": "'unused' is defined but never used. Allowed unused args must match /^_/u.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-inner-declarations",
+          "severity": 2,
+          "line": 27,
+          "column": 5,
+          "endLine": 29,
+          "endColumn": 6,
+          "message": "Move function declaration to function body root.",
+          "fixable": false
+        },
+        {
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "severity": 2,
+          "line": 27,
+          "column": 28,
+          "endLine": 27,
+          "endColumn": 31,
+          "message": "Unexpected any. Specify a different type.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-underscore-dangle",
+          "severity": 2,
+          "line": 32,
+          "column": 9,
+          "endLine": 32,
+          "endColumn": 21,
+          "message": "Unexpected dangling '_' in '_ignored'.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-console",
+          "severity": 1,
+          "line": 33,
+          "column": 3,
+          "endLine": 33,
+          "endColumn": 14,
+          "message": "Unexpected console statement.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-restricted-globals",
+          "severity": 2,
+          "line": 33,
+          "column": 27,
+          "endLine": 33,
+          "endColumn": 31,
+          "message": "Unexpected use of 'name'.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-useless-computed-key",
+          "severity": 2,
+          "line": 43,
+          "column": 23,
+          "endLine": 43,
+          "endColumn": 38,
+          "message": "Unnecessarily computed property ['computed'] found.",
+          "fixable": true
+        }
+      ],
+      "suppressed": [
+        {
+          "ruleId": "no-console",
+          "severity": 1,
+          "line": 19,
+          "column": 1,
+          "endLine": 19,
+          "endColumn": 12,
+          "message": "Unexpected console statement.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-bitwise",
+          "severity": 2,
+          "line": 22,
+          "column": 24,
+          "endLine": 22,
+          "endColumn": 29,
+          "message": "Unexpected use of '|'.",
+          "fixable": false
+        }
+      ]
+    },
+    "sameSource.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "simple-import-sort/exports",
+          "severity": 2,
+          "line": 7,
+          "column": 1,
+          "endLine": 7,
+          "endColumn": 53,
+          "message": "Run autofix to sort these exports!",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "script.js": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-require-imports",
+          "severity": 2,
+          "line": 1,
+          "column": 14,
+          "endLine": 1,
+          "endColumn": 29,
+          "message": "A `require()` style import is forbidden.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-var",
+          "severity": 2,
+          "line": 3,
+          "column": 1,
+          "endLine": 3,
+          "endColumn": 33,
+          "message": "Unexpected var, use let or const instead.",
+          "fixable": true
+        },
+        {
+          "ruleId": "no-buffer-constructor",
+          "severity": 2,
+          "line": 4,
+          "column": 16,
+          "endLine": 4,
+          "endColumn": 29,
+          "message": "new Buffer() is deprecated. Use Buffer.from(), Buffer.alloc(), or Buffer.allocUnsafe() instead.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-inner-declarations",
+          "severity": 2,
+          "line": 7,
+          "column": 3,
+          "endLine": 9,
+          "endColumn": 4,
+          "message": "Move function declaration to program root.",
+          "fixable": false
+        },
+        {
+          "ruleId": "class-methods-use-this",
+          "severity": 2,
+          "line": 14,
+          "column": 3,
+          "endLine": 14,
+          "endColumn": 15,
+          "message": "Expected 'this' to be used by class method 'computed'.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 20,
+          "column": 3,
+          "endLine": 20,
+          "endColumn": 13,
+          "message": "'notDefined' is not defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-restricted-globals",
+          "severity": 2,
+          "line": 21,
+          "column": 10,
+          "endLine": 21,
+          "endColumn": 15,
+          "message": "Unexpected use of 'isNaN'. Use Number.isNaN instead https://github.com/airbnb/javascript#standard-library--isnan",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-restricted-globals",
+          "severity": 2,
+          "line": 21,
+          "column": 23,
+          "endLine": 21,
+          "endColumn": 28,
+          "message": "Unexpected use of 'event'.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-new",
+          "severity": 2,
+          "line": 24,
+          "column": 1,
+          "endLine": 24,
+          "endColumn": 37,
+          "message": "Do not use 'new' for side effects.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-promise-executor-return",
+          "severity": 2,
+          "line": 24,
+          "column": 26,
+          "endLine": 24,
+          "endColumn": 35,
+          "message": "Return values from promise executor functions cannot be read.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-alert",
+          "severity": 1,
+          "line": 26,
+          "column": 3,
+          "endLine": 26,
+          "endColumn": 14,
+          "message": "Unexpected alert.",
+          "fixable": false
+        },
+        {
+          "ruleId": "prettier/prettier",
+          "severity": 2,
+          "line": 29,
+          "column": 41,
+          "endLine": 29,
+          "endColumn": 49,
+          "message": "Replace `'quoted'` with `quoted`",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "typed.stories.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ],
+        "storybook/await-interactions": [
+          2
+        ],
+        "storybook/context-in-play-function": [
+          2
+        ],
+        "storybook/default-exports": [
+          2
+        ],
+        "storybook/hierarchy-separator": [
+          1
+        ],
+        "storybook/no-redundant-story-name": [
+          1
+        ],
+        "storybook/no-renderer-packages": [
+          2
+        ],
+        "storybook/prefer-pascal-case": [
+          1
+        ],
+        "storybook/story-exports": [
+          2
+        ],
+        "storybook/use-storybook-expect": [
+          2
+        ],
+        "storybook/use-storybook-testing-library": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "storybook/no-renderer-packages",
+          "severity": 2,
+          "line": 1,
+          "column": 1,
+          "endLine": 1,
+          "endColumn": 56,
+          "message": "Do not import renderer package \"@storybook/react\" directly. Use a framework package instead (e.g. @storybook/nextjs, @storybook/react-vite, @storybook/nextjs-vite, @storybook/react-webpack5, @storybook/react-native-web-vite).",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "typescriptAware.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "no-useless-constructor",
+          "severity": 2,
+          "line": 3,
+          "column": 3,
+          "endLine": 3,
+          "endColumn": 49,
+          "message": "Useless constructor.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-empty-function",
+          "severity": 2,
+          "line": 3,
+          "column": 47,
+          "endLine": 3,
+          "endColumn": 49,
+          "message": "Unexpected empty constructor.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-use-before-define",
+          "severity": 2,
+          "line": 11,
+          "column": 27,
+          "endLine": 11,
+          "endColumn": 32,
+          "message": "'Later' was used before it was defined.",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-constant-condition",
+          "severity": 1,
+          "line": 15,
+          "column": 10,
+          "endLine": 15,
+          "endColumn": 14,
+          "message": "Unexpected constant condition.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "unit.spec.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "afterAll": false,
+        "afterEach": false,
+        "beforeAll": false,
+        "beforeEach": false,
+        "describe": false,
+        "expect": false,
+        "fit": false,
+        "it": false,
+        "jest": false,
+        "test": false,
+        "xdescribe": false,
+        "xit": false,
+        "xtest": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "jest": {
+          "version": 29
+        },
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "**/*.test.+(js|jsx|ts|tsx)",
+              "**/*.spec.+(js|jsx|ts|tsx)"
+            ]
+          }
+        ],
+        "jest/expect-expect": [
+          1
+        ],
+        "jest/no-alias-methods": [
+          2
+        ],
+        "jest/no-commented-out-tests": [
+          1
+        ],
+        "jest/no-conditional-expect": [
+          2
+        ],
+        "jest/no-deprecated-functions": [
+          2
+        ],
+        "jest/no-disabled-tests": [
+          1
+        ],
+        "jest/no-done-callback": [
+          2
+        ],
+        "jest/no-export": [
+          2
+        ],
+        "jest/no-focused-tests": [
+          2
+        ],
+        "jest/no-identical-title": [
+          2
+        ],
+        "jest/no-interpolation-in-snapshots": [
+          2
+        ],
+        "jest/no-jasmine-globals": [
+          2
+        ],
+        "jest/no-mocks-import": [
+          2
+        ],
+        "jest/no-standalone-expect": [
+          2
+        ],
+        "jest/no-test-prefixes": [
+          2
+        ],
+        "jest/prefer-to-be": [
+          2
+        ],
+        "jest/prefer-to-contain": [
+          2
+        ],
+        "jest/prefer-to-have-length": [
+          2
+        ],
+        "jest/valid-describe-callback": [
+          2
+        ],
+        "jest/valid-expect": [
+          2
+        ],
+        "jest/valid-expect-in-promise": [
+          2
+        ],
+        "jest/valid-title": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "react/jsx-sort-props",
+          "severity": 2,
+          "line": 4,
+          "column": 40,
+          "endLine": 4,
+          "endColumn": 48,
+          "message": "Props should be sorted alphabetically",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "unit.test.jsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "afterAll": false,
+        "afterEach": false,
+        "beforeAll": false,
+        "beforeEach": false,
+        "describe": false,
+        "expect": false,
+        "fit": false,
+        "it": false,
+        "jest": false,
+        "test": false,
+        "xdescribe": false,
+        "xit": false,
+        "xtest": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "jest": {
+          "version": 29
+        },
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "**/*.test.+(js|jsx|ts|tsx)",
+              "**/*.spec.+(js|jsx|ts|tsx)"
+            ]
+          }
+        ],
+        "jest/expect-expect": [
+          1
+        ],
+        "jest/no-alias-methods": [
+          2
+        ],
+        "jest/no-commented-out-tests": [
+          1
+        ],
+        "jest/no-conditional-expect": [
+          2
+        ],
+        "jest/no-deprecated-functions": [
+          2
+        ],
+        "jest/no-disabled-tests": [
+          1
+        ],
+        "jest/no-done-callback": [
+          2
+        ],
+        "jest/no-export": [
+          2
+        ],
+        "jest/no-focused-tests": [
+          2
+        ],
+        "jest/no-identical-title": [
+          2
+        ],
+        "jest/no-interpolation-in-snapshots": [
+          2
+        ],
+        "jest/no-jasmine-globals": [
+          2
+        ],
+        "jest/no-mocks-import": [
+          2
+        ],
+        "jest/no-standalone-expect": [
+          2
+        ],
+        "jest/no-test-prefixes": [
+          2
+        ],
+        "jest/prefer-to-be": [
+          2
+        ],
+        "jest/prefer-to-contain": [
+          2
+        ],
+        "jest/prefer-to-have-length": [
+          2
+        ],
+        "jest/valid-describe-callback": [
+          2
+        ],
+        "jest/valid-expect": [
+          2
+        ],
+        "jest/valid-expect-in-promise": [
+          2
+        ],
+        "jest/valid-title": [
+          2
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "jest/no-disabled-tests",
+          "severity": 1,
+          "line": 2,
+          "column": 3,
+          "endLine": 6,
+          "endColumn": 5,
+          "message": "Tests should not be skipped",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/no-test-prefixes",
+          "severity": 2,
+          "line": 2,
+          "column": 3,
+          "endLine": 2,
+          "endColumn": 6,
+          "message": "Use \"it.skip\" instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/valid-expect",
+          "severity": 2,
+          "line": 3,
+          "column": 5,
+          "endLine": 3,
+          "endColumn": 17,
+          "message": "Expect must have a corresponding matcher call",
+          "fixable": false
+        },
+        {
+          "ruleId": "no-undef",
+          "severity": 2,
+          "line": 5,
+          "column": 5,
+          "endLine": 5,
+          "endColumn": 7,
+          "message": "'cy' is not defined.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "unit.test.ts": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "afterAll": false,
+        "afterEach": false,
+        "beforeAll": false,
+        "beforeEach": false,
+        "describe": false,
+        "expect": false,
+        "fit": false,
+        "it": false,
+        "jest": false,
+        "test": false,
+        "xdescribe": false,
+        "xit": false,
+        "xtest": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "jest": {
+          "version": 29
+        },
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "**/*.test.+(js|jsx|ts|tsx)",
+              "**/*.spec.+(js|jsx|ts|tsx)"
+            ]
+          }
+        ],
+        "jest/expect-expect": [
+          1
+        ],
+        "jest/no-alias-methods": [
+          2
+        ],
+        "jest/no-commented-out-tests": [
+          1
+        ],
+        "jest/no-conditional-expect": [
+          2
+        ],
+        "jest/no-deprecated-functions": [
+          2
+        ],
+        "jest/no-disabled-tests": [
+          1
+        ],
+        "jest/no-done-callback": [
+          2
+        ],
+        "jest/no-export": [
+          2
+        ],
+        "jest/no-focused-tests": [
+          2
+        ],
+        "jest/no-identical-title": [
+          2
+        ],
+        "jest/no-interpolation-in-snapshots": [
+          2
+        ],
+        "jest/no-jasmine-globals": [
+          2
+        ],
+        "jest/no-mocks-import": [
+          2
+        ],
+        "jest/no-standalone-expect": [
+          2
+        ],
+        "jest/no-test-prefixes": [
+          2
+        ],
+        "jest/prefer-to-be": [
+          2
+        ],
+        "jest/prefer-to-contain": [
+          2
+        ],
+        "jest/prefer-to-have-length": [
+          2
+        ],
+        "jest/valid-describe-callback": [
+          2
+        ],
+        "jest/valid-expect": [
+          2
+        ],
+        "jest/valid-expect-in-promise": [
+          2
+        ],
+        "jest/valid-title": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "jest/no-focused-tests",
+          "severity": 2,
+          "line": 6,
+          "column": 6,
+          "endLine": 6,
+          "endColumn": 10,
+          "message": "Unexpected focused test",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/prefer-to-have-length",
+          "severity": 2,
+          "line": 7,
+          "column": 34,
+          "endLine": 7,
+          "endColumn": 38,
+          "message": "Use toHaveLength() instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/prefer-to-be",
+          "severity": 2,
+          "line": 8,
+          "column": 20,
+          "endLine": 8,
+          "endColumn": 24,
+          "message": "Use `toBeUndefined` instead",
+          "fixable": true
+        },
+        {
+          "ruleId": "jest/expect-expect",
+          "severity": 1,
+          "line": 11,
+          "column": 3,
+          "endLine": 11,
+          "endColumn": 5,
+          "message": "Test has no assertions",
+          "fixable": false
+        },
+        {
+          "ruleId": "jest/no-identical-title",
+          "severity": 2,
+          "line": 11,
+          "column": 6,
+          "endLine": 11,
+          "endColumn": 13,
+          "message": "Test title is used multiple times in the same describe block",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    },
+    "view.tsx": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {},
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "react/self-closing-comp",
+          "severity": 2,
+          "line": 1,
+          "column": 27,
+          "endLine": 1,
+          "endColumn": 32,
+          "message": "Empty components are self-closing",
+          "fixable": true
+        }
+      ],
+      "suppressed": []
+    },
+    "waiting.cy.js": {
+      "parser": "@typescript-eslint/parser",
+      "globals": {
+        "Cypress": false,
+        "after": false,
+        "afterEach": false,
+        "assert": false,
+        "before": false,
+        "beforeEach": false,
+        "chai": false,
+        "context": false,
+        "cy": false,
+        "describe": false,
+        "expect": false,
+        "it": false,
+        "mocha": false,
+        "run": false,
+        "setup": false,
+        "specify": false,
+        "suite": false,
+        "suiteSetup": false,
+        "suiteTeardown": false,
+        "teardown": false,
+        "test": false,
+        "xcontext": false,
+        "xdescribe": false,
+        "xit": false,
+        "xspecify": false
+      },
+      "parserOptions": {
+        "ecmaFeatures": {
+          "jsx": true,
+          "generators": false,
+          "objectLiteralDuplicateProperties": false
+        },
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+      },
+      "settings": {
+        "import/resolver": {
+          "node": {
+            "extensions": [
+              ".js",
+              ".jsx",
+              ".json"
+            ]
+          }
+        },
+        "react": {
+          "pragma": "React",
+          "version": "detect"
+        },
+        "propWrapperFunctions": [
+          "forbidExtraProps",
+          "exact",
+          "Object.freeze"
+        ],
+        "import/extensions": [
+          ".js",
+          ".mjs",
+          ".jsx"
+        ],
+        "import/core-modules": [],
+        "import/ignore": [
+          "node_modules",
+          "\\.(coffee|scss|css|less|hbs|svg|json)$"
+        ]
+      },
+      "rules": {
+        "constructor-super": [
+          2
+        ],
+        "cypress/no-assigning-return-values": [
+          2
+        ],
+        "cypress/no-async-tests": [
+          2
+        ],
+        "cypress/no-unnecessary-waiting": [
+          2
+        ],
+        "cypress/unsafe-to-chain-command": [
+          2
+        ],
+        "getter-return": [
+          2,
+          {
+            "allowImplicit": true
+          }
+        ],
+        "import/no-extraneous-dependencies": [
+          2,
+          {
+            "devDependencies": [
+              "test/**",
+              "tests/**",
+              "spec/**",
+              "**/__tests__/**",
+              "**/__mocks__/**",
+              "test.{js,jsx}",
+              "test-*.{js,jsx}",
+              "**/*{.,_}{test,spec}.{js,jsx}",
+              "**/jest.config.js",
+              "**/jest.setup.js",
+              "**/vue.config.js",
+              "**/webpack.config.js",
+              "**/webpack.config.*.js",
+              "**/rollup.config.js",
+              "**/rollup.config.*.js",
+              "**/gulpfile.js",
+              "**/gulpfile.*.js",
+              "**/Gruntfile{,.js}",
+              "**/protractor.conf.js",
+              "**/protractor.conf.*.js",
+              "**/karma.conf.js",
+              "**/.eslintrc.js"
+            ],
+            "optionalDependencies": false
+          }
+        ],
+        "no-class-assign": [
+          2
+        ],
+        "no-const-assign": [
+          2
+        ],
+        "no-dupe-args": [
+          2
+        ],
+        "no-dupe-class-members": [
+          2
+        ],
+        "no-dupe-keys": [
+          2
+        ],
+        "no-func-assign": [
+          2
+        ],
+        "no-import-assign": [
+          2
+        ],
+        "no-new-symbol": [
+          2
+        ],
+        "no-obj-calls": [
+          2
+        ],
+        "no-redeclare": [
+          2
+        ],
+        "no-setter-return": [
+          2
+        ],
+        "no-this-before-super": [
+          2
+        ],
+        "no-undef": [
+          2
+        ],
+        "no-unreachable": [
+          2
+        ],
+        "no-unsafe-negation": [
+          2
+        ],
+        "no-with": [
+          2
+        ],
+        "react/jsx-filename-extension": [
+          2,
+          {
+            "extensions": [
+              ".tsx"
+            ]
+          }
+        ],
+        "react/jsx-no-undef": [
+          2
+        ]
+      },
+      "messages": [
+        {
+          "ruleId": "cypress/no-async-tests",
+          "severity": 2,
+          "line": 7,
+          "column": 1,
+          "endLine": 13,
+          "endColumn": 3,
+          "message": "Avoid using async functions with Cypress tests",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-async-tests",
+          "severity": 2,
+          "line": 7,
+          "column": 1,
+          "endLine": 13,
+          "endColumn": 3,
+          "message": "Avoid using async functions with Cypress tests",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-async-tests",
+          "severity": 2,
+          "line": 7,
+          "column": 1,
+          "endLine": 13,
+          "endColumn": 3,
+          "message": "Avoid using async functions with Cypress tests",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/no-unnecessary-waiting",
+          "severity": 2,
+          "line": 10,
+          "column": 3,
+          "endLine": 10,
+          "endColumn": 17,
+          "message": "Do not wait for arbitrary time periods",
+          "fixable": false
+        },
+        {
+          "ruleId": "cypress/unsafe-to-chain-command",
+          "severity": 2,
+          "line": 11,
+          "column": 3,
+          "endLine": 11,
+          "endColumn": 22,
+          "message": "It is unsafe to chain further commands that rely on the subject after this command. It is best to split the chain, chaining again from `cy.` in a next command line.",
+          "fixable": false
+        }
+      ],
+      "suppressed": []
+    }
+  }
+}

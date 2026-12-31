@@ -1,14 +1,16 @@
-module.exports = {
-  extends: [
-    './config/base.js',
-    './config/imports.js',
-    './config/typescript.js',
-    './config/json.js',
-    './config/view.js',
-    './config/e2e.js',
-    './config/testing.js',
-    './config/overrides.js',
-    './config/generators.js',
-    './config/storybook.js',
-  ],
-};
+/**
+ * Flat config array for ESLint 9. Order matters: a later entry wins over an
+ * earlier one for the files it matches.
+ *
+ * Cypress, MDX and Storybook are separate, opt-in entries. See README.md.
+ */
+module.exports = [
+  ...require('./config/base'),
+  ...require('./config/imports'),
+  ...require('./config/typescript'),
+  ...require('./config/json'),
+  ...require('./config/view'),
+  ...require('./config/testing'),
+  ...require('./config/overrides'),
+  ...require('./config/generators'),
+];
